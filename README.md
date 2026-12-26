@@ -22,7 +22,7 @@ It takes under a minute. You need nothing else in the Claude app. In Claude Code
 
 ### Claude app (web, desktop or mobile)
 
-1. Download `brand-taste-builder.skill` from [Releases](../../releases/latest). If there is no release, use **Code → Download ZIP** on this page.
+1. Open [`dist/brand-taste-builder.skill`](dist/brand-taste-builder.skill) and press the download button.
 2. In Claude, open **Settings → Capabilities → Skills** and add the file. Menu names can differ by plan and app version, and some organisations restrict this.
 3. Start a new chat and say: `Build me a brand for …`
 
@@ -146,6 +146,7 @@ references/         guidance, read only when needed
 scripts/            Python, standard library only
 examples/moorhand/  a complete fictional brand
 tests/              five scenarios, and attempts to cheat the gate
+dist/               the packaged skill for the Claude app
 ```
 
 </details>
