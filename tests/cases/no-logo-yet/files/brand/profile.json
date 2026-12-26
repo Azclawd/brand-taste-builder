@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "fictional": true,
+  "product": {
+    "name": "Moorhand",
+    "what": "Software that shows a small harbour who is on which mooring, books visiting boats and sends the bills.",
+    "audience": "Harbour masters and seasonal staff at harbours with 20 to 300 moorings, often standing on a quay with wet hands and one bar of signal.",
+    "stage": "Pre-launch"
+  },
+  "positioning": {
+    "alternative": "A whiteboard, a paper diary and a spreadsheet for billing",
+    "reason": "A visiting boat is entered once, on the quay, and that entry becomes the booking, the mooring plan and the bill.",
+    "proof": [
+      "No customer proof yet. Do not imply any."
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Whiteboard, diary and spreadsheet",
+      "looks": "Handwritten, crowded, trusted",
+      "sounds": "Shorthand only the harbour master reads",
+      "source": "user"
+    },
+    {
+      "name": "Enterprise port suites (as a category)",
+      "looks": "Blue and grey, dense menus",
+      "sounds": "Modules, stakeholders, compliance",
+      "source": "user"
+    },
+    {
+      "name": "Marina booking apps (as a category)",
+      "looks": "Sunset photography, rounded cards",
+      "sounds": "Holiday-brochure warmth aimed at boat owners",
+      "source": "user"
+    }
+  ],
+  "personality": {
+    "calm_bold": 4,
+    "premium_playful": 2,
+    "technical_human": 4,
+    "traditional_unexpected": 2,
+    "quiet_talkative": 1
+  },
+  "taste": {
+    "loves": [
+      {
+        "id": "love.1",
+        "ref": "A working fishing boat out of the water: dark topsides, one painted line, red below",
+        "why": "Three flat colours, each with a job. The line is there because the boat needs it.",
+        "source": "user description"
+      },
+      {
+        "id": "love.2",
+        "ref": "A page of printed tide tables",
+        "why": "Hundreds of numbers, no boxes, still readable in bad light. Rules and alignment do all the work.",
+        "source": "user description"
+      },
+      {
+        "id": "love.3",
+        "ref": "Dub's marketing site (dub.co)",
+        "why": "Nearly one colour. Extra colours act as labels, never as mood. The product is the picture.",
+        "source": "user-supplied style reference"
+      }
+    ],
+    "hates": [
+      {
+        "id": "hate.1",
+        "ref": "Glassy SaaS dashboards: blue gradients, floating rounded cards, soft shadows",
+        "why": "Looks like it would break in rain. Every card shouts at the same volume.",
+        "source": "user description"
+      },
+      {
+        "id": "hate.2",
+        "ref": "Yacht-club brochures: gold script, sunset, champagne",
+        "why": "Sells leisure to owners. Our people are at work.",
+        "source": "user description"
+      }
+    ],
+    "rules": [
+      {
+        "id": "taste.type",
+        "rule": "Letterforms look painted on or stamped, never delicate",
+        "from": [
+          "love.1",
+          "hate.2"
+        ],
+        "test": "Slab or heavy grotesque display, weight 700 or more, no script or hairline serif"
+      },
+      {
+        "id": "taste.colour",
+        "rule": "Flat paint colours, each with one job",
+        "from": [
+          "love.1",
+          "love.3"
+        ],
+        "test": "No gradients; every colour maps to a named role"
+      },
+      {
+        "id": "taste.density",
+        "rule": "Lists are ruled tables, not grids of cards",
+        "from": [
+          "love.2",
+          "hate.1"
+        ],
+        "test": "Rows with hairlines and aligned figures"
+      },
+      {
+        "id": "taste.imagery",
+        "rule": "Show work, equipment and weather, never leisure",
+        "from": [
+          "love.1",
+          "hate.2"
+        ],
+        "test": "No sunsets, champagne or posed crew"
+      },
+      {
+        "id": "taste.tone",
+        "rule": "Say the fact, then stop",
+        "from": [
+          "love.2",
+          "hate.2"
+        ],
+        "test": "Sentences of 18 words or fewer, no exclamation marks"
+      },
+      {
+        "id": "taste.edge",
+        "rule": "Hard edges and no floating layers",
+        "from": [
+          "love.1",
+          "hate.1"
+        ],
+        "test": "Corners of 4px or less, no drop shadows"
+      }
+    ]
+  },
+  "assets": {
+    "name": "evolve",
+    "logo": "none",
+    "colours": "none",
+    "notes": "Working name only."
+  },
+  "surfaces": [
+    "web",
+    "app",
+    "social",
+    "email",
+    "print (quay signs)"
+  ],
+  "culture": {
+    "languages": [
+      "en-GB"
+    ],
+    "notes": "Coastal UK. Welsh and Cornish harbour names must render, so check accented letters."
+  },
+  "constraints": {
+    "accessibility": "WCAG 2.2 AA everywhere. Staff read it outdoors in glare, some in their sixties.",
+    "non_negotiables": [
+      "No nautical puns",
+      "Status never shown by colour alone",
+      "Must print in one colour on a quay sign"
+    ],
+    "notes": ""
+  },
+  "assumptions": [
+    "Audience conditions come from the founder, not from research.",
+    "British English."
+  ],
+  "unknowns": [
+    "Name not final"
+  ]
+}

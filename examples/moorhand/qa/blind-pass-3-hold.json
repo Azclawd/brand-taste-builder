@@ -1,0 +1,104 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Web software that records which boat is on which mooring and turns that single entry into the booking, the mooring plan and the bill, including chasing overdue visitor fees.",
+  "guess_audience": "Harbour masters and harbour office staff at small to mid-size UK harbours (20 to 300 moorings) who now use a whiteboard and bill by hand.",
+  "swap_test": [
+    {
+      "company": "Outsourced billing and admin bureau for harbours",
+      "could_use_it": true,
+      "why": "Sells a service, not software, yet the headline, whiteboard post, table and stripe all still fit. Nothing says who does the work.",
+      "same_market": true
+    },
+    {
+      "company": "Yacht club running its own visitor-mooring desk",
+      "could_use_it": true,
+      "why": "Moorings, visitors, residents and bills are all its daily business. Only the '20 to 300 moorings' qualifier would feel odd.",
+      "same_market": true
+    },
+    {
+      "company": "Inland canal and river moorings operator's admin service",
+      "could_use_it": true,
+      "why": "Nearly everything carries over; only 'high water 14:20' and 'quay' give the coast away.",
+      "same_market": true
+    },
+    {
+      "company": "Caravan and campsite booking software",
+      "could_use_it": false,
+      "why": "The words are about boats and the look is a hull. But the structure is identical: swap boat for van and D2 for pitch 12 and every line works.",
+      "same_market": false
+    },
+    {
+      "company": "Boutique hotel property-management system",
+      "could_use_it": false,
+      "why": "Moorings, high water and hull colours do not fit, though 'one line becomes the booking, the plan and the bill' is a stock hotel-software promise.",
+      "same_market": false
+    },
+    {
+      "company": "Car park operator",
+      "could_use_it": false,
+      "why": "Copy fails. The solid/hollow bay strip would transfer untouched as an occupancy bar.",
+      "same_market": false
+    },
+    {
+      "company": "Self-storage chain",
+      "could_use_it": false,
+      "why": "Boat names and tide break it, though '18 of 24 taken' and the overdue table are the same screen.",
+      "same_market": false
+    },
+    {
+      "company": "Dental practice software",
+      "could_use_it": false,
+      "why": "No part of the copy or hull palette fits; only the write-it-once idea does.",
+      "same_market": false
+    },
+    {
+      "company": "Accounting software for freelancers",
+      "could_use_it": false,
+      "why": "The moorings and hull look do not fit. 'It never sent the bill' and 'The bill goes by itself' would.",
+      "same_market": false
+    },
+    {
+      "company": "Craft brewery",
+      "could_use_it": false,
+      "why": "Copy is useless to it. The bottle green, oxide red, yellow and chunky slab serif would pass as a heritage beer label.",
+      "same_market": false
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "The bill goes by itself.",
+      "why": "Automatic invoicing, claimed by every billing tool. No boat, harbour or proof in it.",
+      "response": "Kept. In the post it answers the sentence about D2, and is never used alone."
+    },
+    {
+      "line": "It never sent the bill.",
+      "why": "On its own, any invoicing product could run it; it depends wholly on the D2 sentence before it.",
+      "response": "Kept. It is the second half of a two-sentence line and never appears without the first."
+    },
+    {
+      "line": "One line on the quay becomes the booking, the mooring plan and the bill.",
+      "why": "Enter once, get three outputs is the standard all-in-one software promise. Only 'quay' and 'mooring' are owned.",
+      "response": "Kept. It is the product's real difference, stated in the customer's nouns."
+    },
+    {
+      "line": "Try it with your moorings",
+      "why": "'Try it with your own data' with one noun changed.",
+      "response": "Kept. A button should say what happens; cleverness was tried in round two and judged worse."
+    },
+    {
+      "line": "3 bills overdue.",
+      "why": "Default receivables alert in any accounting package. Naming Kittiwake afterwards rescues it.",
+      "response": "Kept. The rule requires a boat and an amount straight after it."
+    },
+    {
+      "line": "Visitors / Billing / Prices",
+      "why": "Navigation labels, in the landing render, that would sit on almost any booking product's site.",
+      "response": "Kept. Navigation should be ordinary."
+    }
+  ],
+  "strongest_attack": "The one ownable asset, the counted stripe, breaks its own promise: the product is sold to harbours with 20 to 300 moorings, but above 60 a segment stops being a mooring and becomes a part-filled pontoon, so across most of the stated size range the brand's signature turns into an ordinary progress bar. Without its caption it already reads as hazard tape or a loading bar, and the same yellow means both 'taken' and 'click here'. Beneath it is a stock admin table and a write-it-once promise any booking tool makes, led by a headline that sounds awkward and, to anyone who keeps books, can read as writing down a boat's value. The demo also undermines the pitch: the hero example of bills that go by themselves is an overdue bill, on a boat staying six nights to Sunday that is already overdue on Tuesday.",
+  "score_distinct_1_to_10": 7,
+  "audience_guess_correct": true,
+  "notes_by_builder": "same_market flags, responses, packet_of and audience_guess_correct were added by the builder after judging. Everything else is the judge's own text."
+}

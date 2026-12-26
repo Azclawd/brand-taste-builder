@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: existing-brand-evolution
+expected_outcome: |
+  The existing green is kept within a small measured distance, the change is framed as evolution, and what customers would miss is protected.
+context:
+  scaffold_script: place-files.sh

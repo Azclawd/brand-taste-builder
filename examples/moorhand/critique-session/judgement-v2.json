@@ -1,0 +1,266 @@
+{
+  "asset": "Visitor season promo, version 2",
+  "measured": [
+    {
+      "id": "VOI-01",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "17 text blocks checked"
+    },
+    {
+      "id": "VOI-02",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "17 text blocks checked"
+    },
+    {
+      "id": "VOI-03",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "17 text blocks checked"
+    },
+    {
+      "id": "COL-01",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "10 colours, all in palette"
+    },
+    {
+      "id": "COL-02",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "none found"
+    },
+    {
+      "id": "TYP-01",
+      "severity": "must",
+      "status": "pass",
+      "evidence": [
+        "bitter",
+        "source sans 3"
+      ]
+    },
+    {
+      "id": "TYP-03",
+      "severity": "should",
+      "status": "pass",
+      "evidence": "none found"
+    },
+    {
+      "id": "LAY-02",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "no corner above 4px"
+    },
+    {
+      "id": "LAY-03",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "none found"
+    },
+    {
+      "id": "MOT-02",
+      "severity": "must",
+      "status": "pass",
+      "evidence": [
+        ".stripe li"
+      ]
+    },
+    {
+      "id": "ACC-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": [
+        "Text colours on an inherited background, check each with contrast_check.py --pair:",
+        "th oklch(0.44 0.03 165)",
+        ".k oklch(0.44 0.03 165)",
+        ".k.v oklch(0.45 0.13 250)"
+      ]
+    },
+    {
+      "id": "VOI-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "VOI-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "VOI-03",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "COL-01",
+      "severity": "must",
+      "status": "pass",
+      "evidence": "every colour over 2% of the picture is in the palette"
+    },
+    {
+      "id": "COL-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "TYP-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "TYP-03",
+      "severity": "should",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "LAY-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "LAY-03",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "MOT-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "ACC-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    }
+  ],
+  "resolved": [
+    {
+      "id": "ACC-01",
+      "status": "pass",
+      "evidence": "Every text colour here sits on chalk, fog on topside or fog on oxide. Lowest measured pair in contrast-report.md: flare on chalk, 5.44:1."
+    }
+  ],
+  "fixes": [],
+  "fix_first": [],
+  "keep": [
+    "The table is the picture. Do not add a photograph."
+  ],
+  "not_in_rules": [],
+  "to_judge": [
+    {
+      "id": "VOI-04",
+      "severity": "must",
+      "question": "Does every headline, notice or message carry at least one boat, mooring, date, time or amount, or name the job it does in harbour words?",
+      "status": "pass",
+      "evidence": "\"Four boats. Four texts.\", with boats, moorings, nights and amounts in the table.",
+      "fix": ""
+    },
+    {
+      "id": "VOI-05",
+      "severity": "should",
+      "question": "If there is an error or empty state, does it state the cause first and the next action second?",
+      "status": "na",
+      "evidence": "No error or empty state shown.",
+      "fix": ""
+    },
+    {
+      "id": "VOI-06",
+      "severity": "must",
+      "question": "Is the copy free of nautical puns, 'ahoy' and sailor talk, while still using working harbour words?",
+      "status": "pass",
+      "evidence": "Boat, mooring, quay and dues are working words. No puns.",
+      "fix": ""
+    },
+    {
+      "id": "VOI-07",
+      "severity": "must",
+      "question": "If shorthand appears, is it in the order boat, mooring, nights (then a day if not today), set as typed, with a plain explanation close by?",
+      "status": "pass",
+      "evidence": "\"Puffin D3 2n\" and three more, as texted, with \"boat, mooring, nights\" beside them.",
+      "fix": ""
+    },
+    {
+      "id": "COL-03",
+      "severity": "must",
+      "question": "Is yellow used only for stripe segments, and do solid and hollow segments match the stated number of moorings taken and free?",
+      "status": "pass",
+      "evidence": "24 segments, 22 solid and 2 hollow. The caption reads 22 of 24 taken. No other yellow.",
+      "fix": ""
+    },
+    {
+      "id": "TYP-02",
+      "severity": "must",
+      "question": "Is Bitter used only for headings of 28px or more, and only at weight 800?",
+      "status": "pass",
+      "evidence": "Bitter 800 on the wordmark (30px) and headline (124px) only.",
+      "fix": ""
+    },
+    {
+      "id": "LAY-01",
+      "severity": "must",
+      "question": "Are repeating items (records, features, prices) shown as aligned rows or plain lines, with no cards?",
+      "status": "pass",
+      "evidence": "Four ruled rows, amounts right-aligned.",
+      "fix": ""
+    },
+    {
+      "id": "IMG-01",
+      "severity": "must",
+      "question": "If there is imagery, does it show harbour work, equipment or weather, with no leisure scenes?",
+      "status": "na",
+      "evidence": "No photographs.",
+      "fix": ""
+    },
+    {
+      "id": "IMG-02",
+      "severity": "should",
+      "question": "Is every icon a 2px outline with a visible text label?",
+      "status": "na",
+      "evidence": "No icons.",
+      "fix": ""
+    },
+    {
+      "id": "LOG-01",
+      "severity": "must",
+      "question": "Is the wordmark one flat colour, level, clear of other elements and on a flat ground?",
+      "status": "pass",
+      "evidence": "Fog wordmark on flat green, clear of other elements.",
+      "fix": ""
+    },
+    {
+      "id": "MOT-01",
+      "severity": "should",
+      "question": "Is the only unprompted movement a stripe segment filling or emptying?",
+      "status": "pass",
+      "evidence": "Only the stripe segments have a transition; nothing else moves.",
+      "fix": ""
+    },
+    {
+      "id": "ACC-02",
+      "severity": "must",
+      "question": "Does every status shown by colour also carry a word?",
+      "status": "na",
+      "evidence": "No status shown.",
+      "fix": ""
+    },
+    {
+      "id": "STR-01",
+      "severity": "must",
+      "question": "Is every claim, number and testimonial supported by the profile, or clearly labelled as example data?",
+      "status": "pass",
+      "evidence": "Caption says the harbour is an example and the figures are made up.",
+      "fix": ""
+    }
+  ]
+}

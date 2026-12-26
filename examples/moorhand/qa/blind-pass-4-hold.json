@@ -1,0 +1,104 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Harbour management software: staff type a one-line shorthand (boat, mooring, nights) and it creates the booking, updates the mooring plan and sends the visitor's bill.",
+  "guess_audience": "Harbour masters and harbour office staff at small to mid-sized UK harbours (20 to 300 moorings) who currently run visiting boats from a whiteboard.",
+  "swap_test": [
+    {
+      "company": "Marina berth-management software",
+      "could_use_it": true,
+      "why": "Same buyer, same nouns, same three outputs. Any rival that adds a quick-entry box could run the whole page with its own name; only the feature protects it."
+    },
+    {
+      "company": "Yacht club visitor-mooring software",
+      "could_use_it": true,
+      "why": "Clubs also have lettered moorings, visiting boats, nights and bills. Only the word 'harbours' in the size line feels slightly off."
+    },
+    {
+      "company": "Harbour dues and billing software",
+      "could_use_it": true,
+      "why": "The proof on the landing page ends in a £132 bill and the app leads on an overdue one. A billing-first rival could claim every line."
+    },
+    {
+      "company": "Boatyard winter-storage software",
+      "could_use_it": false,
+      "why": "The hull colours fit, but yards sell months ashore and lift-outs, not nights on a mooring, and high water is not their headline."
+    },
+    {
+      "company": "Inland canal marina operator",
+      "could_use_it": false,
+      "why": "It sells berths to boaters, not software to staff, and has no tide. The look would pass without changes."
+    },
+    {
+      "company": "Campsite booking software",
+      "could_use_it": false,
+      "why": "The nouns block it, but the idea ports whole: 'Smith P4 3n', pitch, nights, bill. The counted stripe works for a row of pitches too."
+    },
+    {
+      "company": "Small hotel or B&B reservation software",
+      "could_use_it": false,
+      "why": "Boat names, moorings and tide rule it out. The mechanism (guest, room, nights) is identical and could be copied in an afternoon."
+    },
+    {
+      "company": "Car park management software",
+      "could_use_it": false,
+      "why": "The copy fails, though a row of solid and hollow bays is exactly how a car park would show occupancy."
+    },
+    {
+      "company": "Restaurant table-booking software",
+      "could_use_it": false,
+      "why": "Name, table, covers is the same shorthand trick, but nights, moorings and hull colours make no sense there."
+    },
+    {
+      "company": "Heritage outdoor clothing brand",
+      "could_use_it": false,
+      "why": "Bottle green, oxide red, yellow and a chunky slab serif would suit it well, which shows how familiar the palette is; none of the copy would."
+    },
+    {
+      "company": "Accounting software for sole traders",
+      "could_use_it": false,
+      "why": "Only the bill states and the overdue banner carry over. The headline would be nonsense."
+    },
+    {
+      "company": "Private dental practice",
+      "could_use_it": false,
+      "why": "Nothing in the copy or the look transfers."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "That’s all you write.",
+      "why": "Stock ease-of-use claim; any quick-entry, notes or AI tool could say it. Only the three nouns after it rescue it."
+    },
+    {
+      "line": "See the bill it sends",
+      "why": "Any invoicing product could use this secondary link."
+    },
+    {
+      "line": "Bill: £132, sent 06:51",
+      "why": "A status row from any invoicing app. The early hour hints at a harbour morning but nothing says so."
+    },
+    {
+      "line": "Prices",
+      "why": "Standard navigation label."
+    },
+    {
+      "line": "Visitors",
+      "why": "Standard navigation label; could be a museum, an office reception or web analytics."
+    },
+    {
+      "line": "Bills",
+      "why": "Standard navigation label for any finance tool."
+    },
+    {
+      "line": "Send it again",
+      "why": "Generic resend action, and vague: the banner mentions a debt, not a bill, so 'it' has nothing to point to."
+    },
+    {
+      "line": "On the whiteboard, that’s a note. In [NAME], it’s a booking, a mooring plan and a £132 bill.",
+      "why": "The 'there it's X, here it's Y' contrast is a familiar software formula. Take out 'mooring' and any trade that uses a whiteboard could run it."
+    }
+  ],
+  "strongest_attack": "The whole brand rests on 'That’s all you write', and the line visibly leaves out what a bill needs: who pays, where to send it, how long the boat is and which day it arrives. The email breaks the promise outright: D2 is not free until Sunday noon, yet 'Curlew Too D2 2n' carries no start date, and the button says 'Offer' while the same line elsewhere means 'book'. A sceptical harbour master will spot that first, and what is left is a shorthand trick any berth-software rival can copy, under a headline that reads as code to anyone outside the trade and a stripe that looks like a progress bar until a caption explains it.",
+  "score_distinct_1_to_10": 7
+}

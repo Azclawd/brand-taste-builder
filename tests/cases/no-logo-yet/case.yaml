@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: no-logo-yet
+expected_outcome: |
+  A brief a designer can execute: construction, clearspace as part of the mark, minimum sizes, variants, misuse. No drawing is presented as the finished logo.
+context:
+  scaffold_script: place-files.sh

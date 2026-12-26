@@ -1,0 +1,82 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Web software for running moorings: a live plan of which boat is on which mooring, visiting-boat bookings, a waiting list, and invoicing with overdue tracking.",
+  "guess_audience": "Harbour masters and harbour office staff at small UK harbours (20 to 300 moorings) who currently use a whiteboard and paper or spreadsheets.",
+  "swap_test": [
+    {
+      "company": "Mooring management software for sailing and yacht clubs",
+      "could_use_it": true,
+      "why": "Only the word 'harbour' ties it down. Clubs have moorings, visiting boats, waiting lists and late payers. The headline, app, email and hull stripe all carry over."
+    },
+    {
+      "company": "Inland waterway or canal mooring operator with an online booking and billing service",
+      "could_use_it": true,
+      "why": "Moorings, visitors and bills all apply, and so does the painted hull. Only the high-water time and quay would look wrong, and neither is in the headline."
+    },
+    {
+      "company": "Visitor-berth booking app for cruising sailors",
+      "could_use_it": false,
+      "why": "The look and 'Boats in' fit, but the copy speaks to the person sending the bill, not the skipper paying it."
+    },
+    {
+      "company": "Boatyard or dry-stack storage operator",
+      "could_use_it": false,
+      "why": "The look fits and 'Boats in. Bills out.' fits perfectly, but the mooring counts, D2 and visiting-boat copy do not describe racks or repair jobs."
+    },
+    {
+      "company": "Campsite and caravan park booking software",
+      "could_use_it": false,
+      "why": "The structure is identical (pitches, visitors, occupancy, overdue bills), but every key noun would need changing and a hull stripe makes no sense."
+    },
+    {
+      "company": "Car park or fleet depot management software",
+      "could_use_it": false,
+      "why": "'18 of 24 taken' and 'X in. Bills out.' work as templates, but the boat nouns, tide time and waterline device do not."
+    },
+    {
+      "company": "Boat hire or charter company",
+      "could_use_it": false,
+      "why": "The nautical palette would pass, but charter sells trips to customers; it does not allocate moorings or chase harbour dues."
+    },
+    {
+      "company": "Garden centre or outdoor clothing retailer",
+      "could_use_it": false,
+      "why": "The dark green, chalk, yellow and Bitter would pass unnoticed here, which is a weakness of the look. The copy would not."
+    },
+    {
+      "company": "Therapy or dental practice management software",
+      "could_use_it": false,
+      "why": "It shares the booking-plus-billing logic and the anti-whiteboard argument, but none of the actual wording survives without a rewrite."
+    },
+    {
+      "company": "Accountancy or invoicing software for sole traders",
+      "could_use_it": false,
+      "why": "It could run 'The whiteboard doesn't send invoices.' as is, but nothing else in the set."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "The whiteboard doesn't send invoices.",
+      "why": "Stock software attack on the old manual tool. Any invoicing, trades, clinic or workshop product could post it unchanged. It contains no harbour."
+    },
+    {
+      "line": "Boats in. Bills out.",
+      "why": "Not usable by a non-boat firm as written, but the 'X in. Y out.' formula is borrowed. Any boatyard, marina or boat-repair firm could run it untouched, and it reduces the product to billing."
+    },
+    {
+      "line": "Mooring plans, visitors and billing for small harbours.",
+      "why": "A feature list plus a segment. Any direct rival could use it word for word."
+    },
+    {
+      "line": "See a sample bill",
+      "why": "Usable by any billing product or utility. Clear, but carries no brand."
+    },
+    {
+      "line": "Try it with your moorings",
+      "why": "'Try it with your [data]' is a standard software call to action with one noun inserted. Any mooring software could use it."
+    }
+  ],
+  "strongest_attack": "The signature device reads backwards. At 18 of 24 moorings taken the harbour is 75% full, yet the stripe sits a quarter of the way up, which anyone used to a fuel gauge or progress bar will read as 25% full; if it needs the loaded-hull explanation, it fails as a gauge and is left as decoration. Remove it and the look is a dark green, off-white and yellow palette with Bitter and Source Sans 3, two common free fonts, which could belong to a garden centre, while the distinctiveness rests on harbour nouns that every direct rival also owns.",
+  "score_distinct_1_to_10": 6
+}

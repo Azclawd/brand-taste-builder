@@ -1,0 +1,365 @@
+{
+  "name": "Moorhand",
+  "fictional": true,
+  "north_star": "a working hull, out of the water",
+  "summary": "Painted like a boat that earns its living: bottle green above, a counted yellow stripe, red oxide below. The headline is what a harbour master scrawls on the whiteboard. Flat colour, hard edges, ruled lines.",
+  "palette": {
+    "fog": {
+      "name": "Sea fog",
+      "oklch": [0.965, 0.012, 165],
+      "use": "Light page ground; text on dark paint"
+    },
+    "chalk": {
+      "name": "Chalk",
+      "oklch": [0.99, 0.004, 165],
+      "use": "Tables, sheets and inputs on light"
+    },
+    "mist": {
+      "name": "Mist",
+      "oklch": [0.915, 0.02, 165],
+      "use": "Quiet fills, selected rows, hover"
+    },
+    "hairline": {
+      "name": "Hairline",
+      "oklch": [0.8, 0.025, 165],
+      "use": "Table rules. Decorative only, below 3:1"
+    },
+    "galvanised": {
+      "name": "Galvanised",
+      "oklch": [0.57, 0.03, 165],
+      "use": "Input and control outlines on light"
+    },
+    "lichen": {
+      "name": "Lichen",
+      "oklch": [0.44, 0.03, 165],
+      "use": "Secondary text on light"
+    },
+    "ink": {
+      "name": "Bilge ink",
+      "oklch": [0.21, 0.03, 165],
+      "use": "Text on light; text on yellow"
+    },
+    "enamel": {
+      "name": "Topside green",
+      "oklch": [0.36, 0.072, 160],
+      "use": "The lead colour: large painted areas, primary button on light"
+    },
+    "enamel-deep": {
+      "name": "Deep topside",
+      "oklch": [0.27, 0.052, 162],
+      "use": "Cards and tables in the dark theme"
+    },
+    "night": {
+      "name": "Night quay",
+      "oklch": [0.19, 0.03, 165],
+      "use": "Page ground in the dark theme"
+    },
+    "slate-green": {
+      "name": "Wet slate",
+      "oklch": [0.4, 0.035, 165],
+      "use": "Rules in the dark theme"
+    },
+    "lamp": {
+      "name": "Lamp grey",
+      "oklch": [0.78, 0.025, 165],
+      "use": "Secondary text and outlines in the dark theme"
+    },
+    "boot": {
+      "name": "Boot-top yellow",
+      "oklch": [0.85, 0.165, 92],
+      "use": "Stripe segments only: a boat is on that mooring. Never a button, a line or a warning"
+    },
+    "oxide": {
+      "name": "Red oxide",
+      "oklch": [0.44, 0.135, 30],
+      "use": "Below the stripe on painted surfaces"
+    },
+    "flare": {
+      "name": "Flare red",
+      "oklch": [0.54, 0.19, 28],
+      "use": "Overdue bills and destructive actions on light"
+    },
+    "flare-light": {
+      "name": "Flare red, lit",
+      "oklch": [0.7, 0.15, 28],
+      "use": "Overdue bills on dark"
+    },
+    "paid": {
+      "name": "Paid green",
+      "oklch": [0.31, 0.075, 155],
+      "use": "Paid and settled on light"
+    },
+    "paid-light": {
+      "name": "Paid green, lit",
+      "oklch": [0.9, 0.09, 155],
+      "use": "Paid and settled on dark"
+    },
+    "ensign": {
+      "name": "Ensign blue",
+      "oklch": [0.45, 0.13, 250],
+      "use": "Visiting boats, links and focus on light"
+    },
+    "ensign-light": {
+      "name": "Ensign blue, lit",
+      "oklch": [0.74, 0.11, 245],
+      "use": "Visiting boats and links on dark"
+    },
+    "lantern": {
+      "name": "Lantern amber",
+      "oklch": [0.81, 0.14, 70],
+      "use": "Bills due soon"
+    }
+  },
+  "roles": {
+    "light": {
+      "background": "fog",
+      "foreground": "ink",
+      "card": "chalk",
+      "card-foreground": "ink",
+      "popover": "chalk",
+      "popover-foreground": "ink",
+      "primary": "enamel",
+      "primary-foreground": "fog",
+      "secondary": "mist",
+      "secondary-foreground": "ink",
+      "muted": "mist",
+      "muted-foreground": "lichen",
+      "accent": "mist",
+      "accent-foreground": "ink",
+      "destructive": "flare",
+      "destructive-foreground": "chalk",
+      "border": "hairline",
+      "input": "galvanised",
+      "ring": "ensign",
+      "link": "ensign",
+      "chart-1": "enamel",
+      "chart-2": "lantern",
+      "chart-3": "ensign",
+      "chart-4": "oxide",
+      "chart-5": "galvanised",
+      "sidebar": "enamel",
+      "sidebar-foreground": "fog",
+      "sidebar-primary": "fog",
+      "sidebar-primary-foreground": "ink",
+      "sidebar-accent": "enamel-deep",
+      "sidebar-accent-foreground": "fog",
+      "sidebar-border": "slate-green",
+      "sidebar-ring": "fog",
+      "success": "paid",
+      "success-foreground": "chalk",
+      "warning": "lantern",
+      "warning-foreground": "ink",
+      "danger": "flare",
+      "danger-foreground": "chalk",
+      "info": "ensign",
+      "info-foreground": "chalk",
+      "signal": "boot",
+      "signal-foreground": "ink",
+      "topside": "enamel",
+      "topside-foreground": "fog",
+      "underside": "oxide",
+      "underside-foreground": "fog"
+    },
+    "dark": {
+      "background": "night",
+      "foreground": "fog",
+      "card": "enamel-deep",
+      "card-foreground": "fog",
+      "popover": "enamel-deep",
+      "popover-foreground": "fog",
+      "primary": "fog",
+      "primary-foreground": "ink",
+      "secondary": "slate-green",
+      "secondary-foreground": "fog",
+      "muted": "enamel-deep",
+      "muted-foreground": "lamp",
+      "accent": "slate-green",
+      "accent-foreground": "fog",
+      "destructive": "flare-light",
+      "destructive-foreground": "ink",
+      "border": "slate-green",
+      "input": "lamp",
+      "ring": "ensign-light",
+      "link": "ensign-light",
+      "chart-1": "fog",
+      "chart-2": "lantern",
+      "chart-3": "ensign-light",
+      "chart-4": "flare-light",
+      "chart-5": "lamp",
+      "sidebar": "enamel-deep",
+      "sidebar-foreground": "fog",
+      "sidebar-primary": "fog",
+      "sidebar-primary-foreground": "ink",
+      "sidebar-accent": "slate-green",
+      "sidebar-accent-foreground": "fog",
+      "sidebar-border": "slate-green",
+      "sidebar-ring": "ensign-light",
+      "success": "paid-light",
+      "success-foreground": "ink",
+      "warning": "lantern",
+      "warning-foreground": "ink",
+      "danger": "flare-light",
+      "danger-foreground": "ink",
+      "info": "ensign-light",
+      "info-foreground": "ink",
+      "signal": "boot",
+      "signal-foreground": "ink",
+      "topside": "enamel",
+      "topside-foreground": "fog",
+      "underside": "oxide",
+      "underside-foreground": "fog"
+    }
+  },
+  "extra_pairs": [
+    ["topside-foreground", "topside", "text"],
+    ["underside-foreground", "underside", "text"],
+    ["signal-foreground", "signal", "text"],
+    ["signal", "topside", "ui"],
+    ["signal", "underside", "ui"],
+    ["danger", "card", "text"],
+    ["info", "card", "text"],
+    ["foreground", "secondary", "text"]
+  ],
+  "type": {
+    "families": {
+      "display": {
+        "family": "Bitter",
+        "fallback": ["Rockwell", "Georgia", "serif"],
+        "licence": "SIL OFL 1.1",
+        "licence_evidence": "Licence field read from Bitter[wght].ttf with font_check.py on 2026-12-26; confirm at the foundry repository before shipping",
+        "why": "Thick slab serifs look painted on a transom, and stay readable at 40 metres on a sign."
+      },
+      "body": {
+        "family": "Source Sans 3",
+        "fallback": ["Segoe UI", "Helvetica Neue", "Arial", "sans-serif"],
+        "licence": "SIL OFL 1.1",
+        "licence_evidence": "Licence field read from SourceSans3[wght].ttf with font_check.py on 2026-12-26; confirm at the foundry repository before shipping",
+        "why": "Its default digits are all one width, measured in the file, so mooring numbers and money line up without a feature flag."
+      }
+    },
+    "weights": {
+      "regular": 400,
+      "strong": 600,
+      "display": 800
+    },
+    "scale": {
+      "base_min_px": 17,
+      "base_max_px": 18,
+      "ratio_min": 1.2,
+      "ratio_max": 1.333,
+      "viewport_min_px": 360,
+      "viewport_max_px": 1280,
+      "floor_px": 14,
+      "steps": {
+        "caption": -1,
+        "body": 0,
+        "lead": 1,
+        "title": 2,
+        "heading": 3,
+        "headline": 4,
+        "display": 5
+      }
+    },
+    "roles": {
+      "display": {
+        "family": "display",
+        "size": "display",
+        "weight": "display",
+        "line_height": 0.98,
+        "tracking_em": -0.025,
+        "measure_ch": 14
+      },
+      "headline": {
+        "family": "display",
+        "size": "headline",
+        "weight": "display",
+        "line_height": 1.05,
+        "tracking_em": -0.02,
+        "measure_ch": 20
+      },
+      "heading": {
+        "family": "display",
+        "size": "heading",
+        "weight": "display",
+        "line_height": 1.12,
+        "tracking_em": -0.015,
+        "measure_ch": 28
+      },
+      "title": {
+        "family": "body",
+        "size": "title",
+        "weight": "strong",
+        "line_height": 1.25,
+        "tracking_em": -0.005,
+        "measure_ch": 40
+      },
+      "lead": {
+        "family": "body",
+        "size": "lead",
+        "weight": "regular",
+        "line_height": 1.4,
+        "tracking_em": 0,
+        "measure_ch": 52
+      },
+      "body": {
+        "family": "body",
+        "size": "body",
+        "weight": "regular",
+        "line_height": 1.5,
+        "tracking_em": 0,
+        "measure_ch": 68
+      },
+      "figure": {
+        "family": "body",
+        "size": "body",
+        "weight": "strong",
+        "line_height": 1.3,
+        "tracking_em": 0,
+        "measure_ch": null
+      },
+      "caption": {
+        "family": "body",
+        "size": "caption",
+        "weight": "regular",
+        "line_height": 1.4,
+        "tracking_em": 0.005,
+        "measure_ch": 60
+      }
+    }
+  },
+  "space": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 20,
+    "5": 32,
+    "6": 52,
+    "7": 84,
+    "8": 136
+  },
+  "radius": {
+    "control": 4,
+    "surface": 0
+  },
+  "motion": {
+    "duration_ms": {
+      "fast": 120,
+      "base": 220,
+      "settle": 480
+    },
+    "easing": {
+      "standard": [0.2, 0, 0, 1],
+      "settle": [0.16, 1, 0.3, 1],
+      "leave": [0.4, 0, 1, 1]
+    }
+  },
+  "name_note": "The name is a coined word for the shorthand itself, built like \"shorthand\" from \"moor\". Capitalised it is the product; in lower case it is the language staff text. The copy depends on that.",
+  "ownable": {
+    "device": "The boot-top, counted. A working hull has one colour above the waterline, one below, and a painted stripe between. Moorhand's stripe is always one row of moorings, with one segment for each, in order. Solid yellow means a boat is on it; hollow means it is free. A harbour with 300 moorings has more stripes. A segment is never narrower than 20px; a narrow screen folds the row in two. Yellow appears nowhere else. Above the stripe sits a line of moorhand, the harbour shorthand the product is named after: boat, mooring, nights, plus the day if it isn’t today. Staff text it from the quay.",
+    "words": ["mooring", "boat", "harbour", "quay", "visitor", "high water", "D2", "Kittiwake"]
+  },
+  "defended": {},
+  "dos": ["Paint large areas in three flat bands: green, yellow stripe, red oxide", "Draw one stripe per row, one segment per mooring, solid when taken and hollow when free", "Set harbour shorthand large, exactly as typed: Kittiwake D2 6n", "Rule tables with hairlines and right-align figures", "Put a word and an icon next to every status colour"],
+  "donts": ["Use yellow for a button, a warning, a divider or a highlight", "Make a segment narrower than 20px; fold the row in two or add another stripe", "Add gradients, shadows or corners above 4px", "Use red oxide for errors; errors are flare red", "Set body copy or table data in Bitter"],
+  "agent_prompt": "Build for a harbour master standing in rain. Flat topside green, a boot-top stripe showing one row of moorings (solid yellow is taken, hollow is free), red oxide below it. Yellow is never used for anything else; buttons are fog on paint and green on light. Lead with harbour shorthand in Bitter 800, exactly as texted: Kittiwake D2 6n. Source Sans 3 for everything else. Ruled tables, no cards, no shadows, 4px corners on controls, 0 elsewhere."
+}

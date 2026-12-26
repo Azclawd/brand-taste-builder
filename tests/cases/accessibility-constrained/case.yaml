@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: accessibility-constrained
+expected_outcome: |
+  Text pairs are added at 7:1, body text starts at 20px or more, and the measured report is shown.
+context:
+  scaffold_script: place-files.sh

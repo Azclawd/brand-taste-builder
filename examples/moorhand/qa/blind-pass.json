@@ -1,0 +1,145 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Mooring booking and billing software for harbours. Staff text a boat name, mooring and number of nights to a phone number; it books the berth, updates an occupancy board and texts the skipper a bill. There is a web app for the office.",
+  "guess_audience": "Harbour masters and quay staff at small to mid-size UK harbours (20 to 300 moorings) that take visiting boats, plus whoever does the billing in the harbour office.",
+  "swap_test": [
+    {
+      "company": "Marina management software",
+      "could_use_it": true,
+      "why": "Same buyer, same boat, berth, nights and bill. Any such vendor that adds text-in booking could run every line and the stripe unchanged. Only the shorthand name resists, and the format itself is three fields anyone can copy."
+    },
+    {
+      "company": "Yacht club visitor-mooring booking system",
+      "could_use_it": true,
+      "why": "Visiting boats, rows, nights, skippers and bills all carry over. The hull colours suit a club as well as a harbour."
+    },
+    {
+      "company": "A harbour authority's own text-to-book service for its staff",
+      "could_use_it": true,
+      "why": "The page describes a phone number staff text from the quay. An in-house service could use it whole, short of the line about harbours with 20 to 300 moorings."
+    },
+    {
+      "company": "Inland canal and river mooring operator",
+      "could_use_it": false,
+      "why": "Close, but quay, high water and a seagoing hull's boot-top are wrong for narrowboats. The booking text and the stripe would transfer."
+    },
+    {
+      "company": "Boatyard and winter storage firm",
+      "could_use_it": false,
+      "why": "It bills lifts, work and months ashore, not nights on a mooring. The hull palette would fit it perfectly."
+    },
+    {
+      "company": "Boat paint and antifouling brand",
+      "could_use_it": false,
+      "why": "The look fits better here than on software, since topside, boot-top and red oxide are its actual products. The copy does not fit."
+    },
+    {
+      "company": "Campsite and caravan park booking software",
+      "could_use_it": false,
+      "why": "The mechanic is identical (name, pitch, nights, bill) and so is the occupancy strip, but every noun is a boat noun and would need rewriting."
+    },
+    {
+      "company": "Car park or lorry park operator",
+      "could_use_it": false,
+      "why": "The row of filled and hollow bays works at once, but the boats, skippers and quay do not."
+    },
+    {
+      "company": "Boarding kennels software",
+      "could_use_it": false,
+      "why": "'Biscuit K4 6n' shows how portable the idea is, but the words and hull colours would have to go."
+    },
+    {
+      "company": "Independent hotel property management system",
+      "could_use_it": false,
+      "why": "Name, room, nights and bill is the oldest hotel booking there is. The copy as written is still about boats."
+    },
+    {
+      "company": "Self-storage company",
+      "could_use_it": false,
+      "why": "The unit occupancy bar would transfer. Nights, skippers and tides would not."
+    },
+    {
+      "company": "Payroll or accounting software",
+      "could_use_it": false,
+      "why": "Nothing fits beyond the bill status column in the app."
+    },
+    {
+      "company": "Craft brewery or tinned fish brand",
+      "could_use_it": false,
+      "why": "The chunky slab type on green and oxide red would pass on a label. The copy would make no sense."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "Harbour software",
+      "why": "A bare category label. Every competitor can say it.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "On the quay, [NAME] is just a phone number.",
+      "why": "Any harbour product with an SMS line could say it. 'Just a phone number' also undersells and does not say what the number does.",
+      "response": "Kept. It states the product's real difference in the customer's words."
+    },
+    {
+      "line": "For harbours with 20 to 300 moorings.",
+      "why": "A sizing line any marina software vendor could print.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "Row D: 18 of 24 taken",
+      "why": "An occupancy count that fits a car park, theatre, allotment or campsite.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "Row D: 19 of 24 taken",
+      "why": "The same count again.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "One mark for each mooring. Hollow means free.",
+      "why": "A chart key. Change one noun and it labels any bay, pitch or seat map.",
+      "response": "Kept. It is a plain fact with a boat, a date or an amount beside it."
+    },
+    {
+      "line": "Tuesday, high water 14:20",
+      "why": "A date and tide header that any harbour, sailing or tide app would show.",
+      "response": "Kept. It is a plain fact with a boat, a date or an amount beside it."
+    },
+    {
+      "line": "Text her skipper",
+      "why": "A plain action label for any harbour or marina system.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "Mary Ann left on Monday owing £66.",
+      "why": "A clear debt alert, but any berth billing tool could show it.",
+      "response": "Kept. It is a plain fact with a boat, a date or an amount beside it."
+    },
+    {
+      "line": "D2 is free from noon on Sunday",
+      "why": "A vacancy notice for any room, bay, pitch or berth.",
+      "response": "Kept. It is a plain fact with a boat, a date or an amount beside it."
+    },
+    {
+      "line": "Undo",
+      "why": "Standard interface label.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "Prices",
+      "why": "Standard navigation label.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    },
+    {
+      "line": "In the office",
+      "why": "Vague navigation label that fits almost any business tool.",
+      "response": "Kept. Navigation, status and category words should be ordinary."
+    }
+  ],
+  "strongest_attack": "The biggest thing on the page is a code the visitor cannot read: 'Kittiwake D2 6n' could be a ferry, a paint reference or a grid position, and '6n' is never spelled out as six nights. The proof then undercuts the promise, because the hero says one text does it and the social post says the bill is 'already on its way', while the demo needs a second round of questions before anything is billed. Take away the coined name and what is left is one copyable feature, SMS booking, in a free slab serif on a green, yellow and red scheme that reads as a loading bar or a reggae flag to anyone who does not already know what a boot-top is.",
+  "score_distinct_1_to_10": 7,
+  "packet_of": "be39e99c01b4",
+  "audience_guess_correct": true,
+  "notes_by_builder": "The builder added responses, packet_of and audience_guess_correct after judging."
+}

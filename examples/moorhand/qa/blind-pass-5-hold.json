@@ -1,0 +1,104 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Harbour management software: staff type a short line (boat, mooring, nights) and it makes the booking, updates the mooring plan and sends the visitor's bill.",
+  "guess_audience": "Harbour masters and quay staff at small UK harbours with 20 to 300 moorings, currently using a whiteboard or paper.",
+  "swap_test": [
+    {
+      "company": "Marina berth-management software",
+      "could_use_it": true,
+      "why": "Same buyer, same job. Swap the name and every screen, boat and bill still works; a marina would say berth, but nothing else stops it."
+    },
+    {
+      "company": "Yacht club mooring and visitor-billing software",
+      "could_use_it": true,
+      "why": "Row D, visiting boats, resident boats and overdue bills all carry over untouched."
+    },
+    {
+      "company": "Port or harbour authority's own visitor-mooring system",
+      "could_use_it": true,
+      "why": "An in-house tool could wear this whole. Nothing in it says independent product rather than council harbour office."
+    },
+    {
+      "company": "Mooring booking app for skippers",
+      "could_use_it": false,
+      "why": "Same trade and same look would fit, but the copy speaks to the person taking the boat in, not the one arriving."
+    },
+    {
+      "company": "Boatyard winter storage and lift-out software",
+      "could_use_it": false,
+      "why": "Hull colours fit perfectly; nights, high water and mooring rows do not."
+    },
+    {
+      "company": "Campsite and caravan pitch booking software",
+      "could_use_it": false,
+      "why": "The mechanic (guest, pitch, nights) transfers exactly, but the boats, tide and hull stripe need rewriting."
+    },
+    {
+      "company": "Small hotel or B&B front-desk software",
+      "could_use_it": false,
+      "why": "Name, room, nights is the same idea, but every noun and the stripe's hull logic would have to go."
+    },
+    {
+      "company": "Car park operator",
+      "could_use_it": false,
+      "why": "The filled and hollow bay strip would suit it well; the copy would not."
+    },
+    {
+      "company": "Marine paint or chandlery brand",
+      "could_use_it": false,
+      "why": "Could take the green, yellow and red hull look tomorrow; the booking copy is useless to it."
+    },
+    {
+      "company": "Restaurant table-booking software",
+      "could_use_it": false,
+      "why": "Shorthand entry is familiar there, but nights, length and mooring are not."
+    },
+    {
+      "company": "Therapy practice software",
+      "could_use_it": false,
+      "why": "Nothing in the copy or look fits."
+    },
+    {
+      "company": "Accountancy or invoicing software",
+      "could_use_it": false,
+      "why": "Only the overdue and bill-sent patterns carry over."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "Prices",
+      "why": "Standard navigation label."
+    },
+    {
+      "line": "Visitors",
+      "why": "Standard app navigation label."
+    },
+    {
+      "line": "Bills",
+      "why": "Standard app navigation label."
+    },
+    {
+      "line": "Paid",
+      "why": "Stock status in any billing tool."
+    },
+    {
+      "line": "Send her bill again",
+      "why": "Any invoicing product's resend button; only 'her' hints at boats."
+    },
+    {
+      "line": "so it already knows her length and who pays",
+      "why": "The usual 'it remembers your customer' promise, lightly dressed; swap length for any attribute."
+    },
+    {
+      "line": "the £132 bill is already on its way",
+      "why": "Any instant-invoicing product with a different figure."
+    },
+    {
+      "line": "so the bill goes to the same number",
+      "why": "Any repeat-customer billing tool."
+    }
+  ],
+  "strongest_attack": "The biggest thing on the page is an unexplained code, 'Kittiwake D2 6n', and it withholds the category: a harbour master must reach the subhead to learn it is an entry format, and the footer to learn it is for harbours. The idea underneath is a quick-entry box, which any marina software rival can add and copy, and the copy makes no claim a rival could not repeat. The stripe breaks its own rule: segments shrink from about 61px on the landing page to about 12px in the app sidebar, where it becomes a decorative strip, and nobody outside boats will read green, yellow and red as a hull rather than a traffic light. The app beneath the input is a stock sidebar, alert and table. The proof is also shaky: the copy stresses that it knows her length, yet every price shown fits a flat £22 a night, so length appears to do nothing.",
+  "score_distinct_1_to_10": 7
+}

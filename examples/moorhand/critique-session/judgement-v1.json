@@ -1,0 +1,340 @@
+{
+  "asset": "Visitor season promo, version 1",
+  "measured": [
+    {
+      "id": "VOI-01",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "'seamless' in \"...so your team can deliver a seamless experience from the first...\"",
+        "'effortlessly' in \"...payments Get paid faster, effortlessly.\"",
+        "'streamlines' in \"Our powerful platform streamlines the whole guest journey so...\"",
+        "'platform' in \"Our powerful platform streamlines the whole...\"",
+        "'Manage' in \"Smart bookings Manage every visitor in one place.\"",
+        "'guest' in \"...streamlines the whole guest journey so your team can...\"",
+        "'guests' in \"Happy guests Trusted by 200+ harbours.\"",
+        "'journey' in \"...the whole guest journey so your team can deliver a...\"",
+        "and 2 more"
+      ]
+    },
+    {
+      "id": "VOI-02",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "25 words: \"Our powerful platform streamlines the whole guest journey so your team can deliver a seaml\""
+      ]
+    },
+    {
+      "id": "VOI-03",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "\"Ahoy! Take the stress out of visitor season\""
+      ]
+    },
+    {
+      "id": "COL-01",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "#0f172a",
+        "#0f766e",
+        "#1d4ed8",
+        "#94a3b8"
+      ]
+    },
+    {
+      "id": "COL-02",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "body: linear-gradient(135deg,#0f766e,#1d4ed8)"
+      ]
+    },
+    {
+      "id": "TYP-01",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "poppins"
+      ]
+    },
+    {
+      "id": "TYP-03",
+      "severity": "should",
+      "status": "fail",
+      "evidence": [
+        ".eyebrow"
+      ]
+    },
+    {
+      "id": "LAY-02",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        ".card: 24px"
+      ]
+    },
+    {
+      "id": "LAY-03",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        ".card: 0 20px 40px rgba(0,0,0,.25)"
+      ]
+    },
+    {
+      "id": "MOT-02",
+      "severity": "must",
+      "status": "na",
+      "evidence": "nothing moves"
+    },
+    {
+      "id": "ACC-01",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        ".card: 2.56:1"
+      ]
+    },
+    {
+      "id": "VOI-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "VOI-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "VOI-03",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "No readable text in this file. Transcribe the copy, then judge it."
+    },
+    {
+      "id": "COL-01",
+      "severity": "must",
+      "status": "fail",
+      "evidence": [
+        "#175eac covers 41%",
+        "#146795 covers 20%",
+        "#116e82 covers 8%",
+        "#1a56c1 covers 7%"
+      ]
+    },
+    {
+      "id": "COL-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "TYP-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "TYP-03",
+      "severity": "should",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "LAY-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "LAY-03",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "MOT-02",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    },
+    {
+      "id": "ACC-01",
+      "severity": "must",
+      "status": "unverified",
+      "evidence": "Needs the page source."
+    }
+  ],
+  "resolved": [],
+  "fixes": [
+    {
+      "id": "VOI-01",
+      "fix": "Cut the paragraph. Use: \"Text each one as it ties up: boat, mooring, nights.\""
+    },
+    {
+      "id": "VOI-02",
+      "fix": "Split the 25-word sentence into two, each under 18 words."
+    },
+    {
+      "id": "VOI-03",
+      "fix": "Drop the exclamation mark along with \"Ahoy\"."
+    },
+    {
+      "id": "COL-01",
+      "fix": "Remove the teal, blue and slate. Use topside, boot-top, oxide, fog and chalk from tokens.css."
+    },
+    {
+      "id": "COL-02",
+      "fix": "Replace the gradient with flat topside green."
+    },
+    {
+      "id": "TYP-01",
+      "fix": "Import tokens.css. Headline in var(--font-display), everything else in var(--font-body)."
+    },
+    {
+      "id": "TYP-03",
+      "fix": "Delete the eyebrow. It repeats the headline."
+    },
+    {
+      "id": "LAY-02",
+      "fix": "Remove the 24px corners along with the cards."
+    },
+    {
+      "id": "LAY-03",
+      "fix": "Remove the shadow. Set the table straight on the paint."
+    },
+    {
+      "id": "ACC-01",
+      "fix": "Card text is 2.56:1. Use ink on chalk, which is 17:1."
+    }
+  ],
+  "fix_first": [
+    "STR-01",
+    "ACC-01",
+    "VOI-04",
+    "COL-03",
+    "COL-02",
+    "COL-01",
+    "TYP-01",
+    "LAY-01"
+  ],
+  "keep": [
+    "One message per page is right for this format.",
+    "Naming visitor season is a good seasonal hook. Give it a date."
+  ],
+  "not_in_rules": [
+    "There is no button or web address, so a reader who is persuaded has nowhere to go.",
+    "\"Instant payments\" is a product claim nobody has checked."
+  ],
+  "to_judge": [
+    {
+      "id": "VOI-04",
+      "severity": "must",
+      "question": "Does every headline, notice or message carry at least one boat, mooring, date, time or amount, or name the job it does in harbour words?",
+      "status": "fail",
+      "evidence": "Headline: \"Take the stress out of visitor season\". No boat, mooring, date or amount.",
+      "fix": "Lead with a number and what staff do: \"Four boats. Four texts.\""
+    },
+    {
+      "id": "VOI-05",
+      "severity": "should",
+      "question": "If there is an error or empty state, does it state the cause first and the next action second?",
+      "status": "na",
+      "evidence": "No error or empty state shown.",
+      "fix": ""
+    },
+    {
+      "id": "VOI-06",
+      "severity": "must",
+      "question": "Is the copy free of nautical puns, 'ahoy' and sailor talk, while still using working harbour words?",
+      "status": "fail",
+      "evidence": "\"Ahoy!\" opens the headline.",
+      "fix": "Open with the night and the number of boats."
+    },
+    {
+      "id": "VOI-07",
+      "severity": "must",
+      "question": "If shorthand appears, is it in the order boat, mooring, nights (then a day if not today), set as typed, with a plain explanation close by?",
+      "status": "na",
+      "evidence": "No shorthand appears.",
+      "fix": ""
+    },
+    {
+      "id": "COL-03",
+      "severity": "must",
+      "question": "Is yellow used only for stripe segments, and do solid and hollow segments match the stated number of moorings taken and free?",
+      "status": "fail",
+      "evidence": "8px yellow rule under the headline. It measures nothing.",
+      "fix": "Remove the rule. Add the stripe: one segment per mooring in the row, solid when taken."
+    },
+    {
+      "id": "TYP-02",
+      "severity": "must",
+      "question": "Is Bitter used only for headings of 28px or more, and only at weight 800?",
+      "status": "na",
+      "evidence": "Bitter is not used at all; TYP-01 covers that.",
+      "fix": ""
+    },
+    {
+      "id": "LAY-01",
+      "severity": "must",
+      "question": "Are repeating items (records, features, prices) shown as aligned rows or plain lines, with no cards?",
+      "status": "fail",
+      "evidence": "Three benefit cards in a row.",
+      "fix": "Replace the cards with one ruled table: the text that came in, and the bill it sent."
+    },
+    {
+      "id": "IMG-01",
+      "severity": "must",
+      "question": "If there is imagery, does it show harbour work, equipment or weather, with no leisure scenes?",
+      "status": "na",
+      "evidence": "No photographs.",
+      "fix": ""
+    },
+    {
+      "id": "IMG-02",
+      "severity": "should",
+      "question": "Is every icon a 2px outline with a visible text label?",
+      "status": "na",
+      "evidence": "No icons.",
+      "fix": ""
+    },
+    {
+      "id": "LOG-01",
+      "severity": "must",
+      "question": "Is the wordmark one flat colour, level, clear of other elements and on a flat ground?",
+      "status": "partial",
+      "evidence": "Wordmark is one colour and level, but set in Poppins on a gradient.",
+      "fix": "Set it in Bitter 800, fog on flat topside green."
+    },
+    {
+      "id": "MOT-01",
+      "severity": "should",
+      "question": "Is the only unprompted movement a stripe segment filling or emptying?",
+      "status": "na",
+      "evidence": "Static page.",
+      "fix": ""
+    },
+    {
+      "id": "ACC-02",
+      "severity": "must",
+      "question": "Does every status shown by colour also carry a word?",
+      "status": "na",
+      "evidence": "No status shown.",
+      "fix": ""
+    },
+    {
+      "id": "STR-01",
+      "severity": "must",
+      "question": "Is every claim, number and testimonial supported by the profile, or clearly labelled as example data?",
+      "status": "fail",
+      "evidence": "\"Trusted by 200+ harbours\". The profile says there is no customer proof.",
+      "fix": "Delete the claim. Say what it does: \"For harbours with 20 to 300 moorings.\""
+    }
+  ]
+}

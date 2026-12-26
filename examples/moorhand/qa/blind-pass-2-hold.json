@@ -1,0 +1,86 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Web software for running a small harbour's moorings: a live plan of which boat is on which mooring, visiting-boat bookings, a waiting list, and billing with overdue chasing.",
+  "guess_audience": "Harbour masters, harbour office staff and small harbour trusts or clubs, probably in the UK (pounds, high water, Ensign blue), with 20 to 300 moorings and currently using a whiteboard.",
+  "swap_test": [
+    {
+      "company": "Mooring contractor that lays and rents out its own moorings",
+      "could_use_it": true,
+      "why": "Boats, mooring numbers, visitors, bills and the stripe all carry over. Nothing marks this as software rather than a mooring rental service. Adjacent industry, so a mild failure."
+    },
+    {
+      "company": "Holiday park or campsite booking software",
+      "could_use_it": false,
+      "why": "The structure transfers exactly (pitch D2, 18 of 24 taken, visitor, bill), but mooring, quay, high water and the hull stripe would all need rewriting."
+    },
+    {
+      "company": "Self-storage operator",
+      "could_use_it": false,
+      "why": "Occupancy and overdue bills fit; visiting boats, tides and the boot-top do not."
+    },
+    {
+      "company": "Car park or parking permit operator",
+      "could_use_it": false,
+      "why": "The segmented bay counter fits any car park, but the copy names boats throughout."
+    },
+    {
+      "company": "Boarding kennels",
+      "could_use_it": false,
+      "why": "'Kittiwake's on D2' could pass as a pet in a kennel, but the next sentence says mooring."
+    },
+    {
+      "company": "Restaurant reservation system",
+      "could_use_it": false,
+      "why": "Table and bill logic is parallel, but the nouns and the hull colours are wrong."
+    },
+    {
+      "company": "Dental practice software",
+      "could_use_it": false,
+      "why": "No line or graphic survives a name change."
+    },
+    {
+      "company": "Small-business invoicing or accounting software",
+      "could_use_it": false,
+      "why": "'Bill's sent' and overdue totals would fit, but the mooring plan and tide line would not."
+    },
+    {
+      "company": "Farm supplies or country outfitter",
+      "could_use_it": false,
+      "why": "The look alone (deep green, yellow, Bitter slab serif) would fit very comfortably; the copy would not."
+    },
+    {
+      "company": "Marine insurance broker",
+      "could_use_it": false,
+      "why": "The palette and boat setting fit, but every line describes allocating and billing moorings."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "Mooring plans, visitors and billing for small harbours.",
+      "why": "A feature list that any marina-software rival could run unchanged."
+    },
+    {
+      "line": "[NAME] shows who is on which mooring, books visiting boats and sends the bill. For harbours with 20 to 300 moorings.",
+      "why": "Clear, but it is the standard category description. Only the size range narrows it, and it gives no reason to choose this product."
+    },
+    {
+      "line": "18 of 24 moorings taken",
+      "why": "A plain occupancy count found in any marina system. Only the stripe makes it branded."
+    },
+    {
+      "line": "Add a visiting boat",
+      "why": "A stock button label for any marina or yacht-club app."
+    },
+    {
+      "line": "Tuesday, high water 14:20",
+      "why": "Could head any tide app, sailing club or harbour website."
+    },
+    {
+      "line": "Put your moorings in",
+      "why": "Any mooring tool could use it. It is also a poor call to action: it sounds like data entry, or like physically laying moorings, and does not say whether this is a trial, sign-up or demo."
+    }
+  ],
+  "strongest_attack": "This brand owns the harbour, not itself: any rival mooring system could run every line tomorrow, because the copy only describes category functions and never says why this product is better. The one ownable idea, the boot-top stripe, is an ordinary segmented occupancy bar until someone explains the hull reference, and at the promised 300 moorings its segments shrink to slivers. The headline is also a riddle to a cold reader: Kittiwake could be a bird or a person, D2 could be anything, 'Bill's sent' can read as a man called Bill, and the story strains when two boats wait for D2 while six moorings sit free, with size mentioned only in passing.",
+  "score_distinct_1_to_10": 6
+}

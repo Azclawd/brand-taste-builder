@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moorhand landing hero (fictional brand)</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:var(--background);color:var(--foreground);font:400 var(--size-body)/1.5 var(--font-body)}
+.hull{position:relative;overflow:hidden;background:var(--topside);color:var(--topside-foreground);--under:22%;--line:26px}
+.hull::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--under);background:var(--underside)}
+.stripe{position:absolute!important;left:0;right:0;bottom:var(--under);height:var(--line);display:flex;gap:6px;padding:0 0 6px;box-sizing:content-box;list-style:none}
+.stripe li{flex:1;border:3px solid var(--signal);background:var(--signal);transition:background-color var(--duration-settle) var(--ease-settle)}
+.stripe li.free{background:transparent}
+.stripe.fold{flex-wrap:wrap;height:calc(var(--line)*2 + 5px);gap:5px}.stripe.fold li{flex:1 0 calc(100%/12 - 5px);height:var(--line)}
+.hull>*{position:relative;z-index:1}
+.hull>.stripe{z-index:0}
+.word{font:800 30px/1 var(--font-display);letter-spacing:-.02em}
+.short{font:800 72px/.98 var(--font-display);letter-spacing:-.02em}
+table{border-collapse:collapse;width:100%;background:var(--card);color:var(--card-foreground);font:400 20px/1.3 var(--font-body)}
+th{font-weight:600;text-align:left;color:var(--muted-foreground);font-size:17px}
+th,td{padding:0 20px;height:56px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{height:46px}
+tr:last-child td{border-bottom:0}
+.r{text-align:right}.m{font-weight:600}
+.free td{background:var(--muted);color:var(--foreground)}
+.k{color:var(--muted-foreground);margin-left:8px;font-size:17px}.k.v{color:var(--info);font-weight:600}
+.s{vertical-align:middle;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.hero{min-height:100vh;--under:19%}
+nav{display:flex;align-items:center;gap:36px;padding:34px 72px 0;font-size:19px;font-weight:600}
+nav .word{margin-right:-12px}.strap{margin-right:auto;font-weight:400;font-size:24px}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+h1{font:800 clamp(64px,11.9vw,190px)/.95 var(--font-display);letter-spacing:-.022em;padding:44px 72px 0;margin-left:-.03em;white-space:nowrap}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 640px;gap:72px;padding:26px 72px 0;align-items:start}
+.lead{font-weight:600;font-size:34px;line-height:1.25;margin-bottom:12px}
+.b{font-size:23px;line-height:1.42;max-width:46ch;margin-bottom:28px}
+.acts{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.acts .btn{min-height:60px;padding:0 28px;font-size:21px}.acts .link{color:inherit;font-weight:600;font-size:21px}
+.slip td{height:62px;font-size:22px;padding:8px 20px;white-space:normal}.slip .you{font-weight:600;font-size:25px}.slip .t{color:var(--muted-foreground);font-size:18px}.slip .m{color:var(--muted-foreground);font-weight:400;width:1%}
+.gauge{position:absolute!important;left:72px;bottom:46px;font-size:24px;line-height:1.35}
+.gauge b{display:block;font-weight:600}
+@media(max-width:1100px){nav,.grid,h1{padding-left:24px;padding-right:24px}nav a{display:none}.strap{font-size:16px}.stripe{flex-wrap:wrap;height:57px;gap:5px}.stripe li{flex:1 0 calc(100%/12 - 5px);height:26px}h1{white-space:normal;font-size:70px;padding-top:36px}.grid{grid-template-columns:1fr;gap:36px}.gauge{left:24px;right:24px;bottom:28px;font-size:19px}.hero{min-height:1210px;--under:13%}.lead{font-size:27px}.b{font-size:20px}td{padding:0 14px}.slip td{height:56px;font-size:17px;padding:8px 12px}.slip .you{font-size:19px}.slip .r{display:none}}
+</style>
+</head>
+<body>
+<main class="hull hero">
+<nav><span class="word">Moorhand</span><span class="strap">Harbour software</span><a href="#office">In the office</a><a href="#rows">Your rows</a><a href="#prices">Prices</a></nav>
+<h1>Kittiwake D2 6n</h1>
+<div class="grid">
+<div class="dark" style="color:inherit"><p class="lead">On the quay, Moorhand is just a phone number.</p>
+<p class="b">Text it boat, mooring, nights. It books Kittiwake in, marks D2 as taken and sends the £132 bill. New boat? It texts back once to ask her length and who to bill.</p>
+<p class="acts"><a class="btn" href="#try">Text a boat to 07700 900118</a><a class="link" href="#learn">Learn moorhand</a></p></div>
+<table class="slip"><tbody><tr><td class="m">You</td><td class="you">Kittiwake D2 6n</td><td class="r t">06:49</td></tr><tr><td class="m">Moorhand</td><td class="">Booked to Sunday noon. New to us.<br>Length, and a number for the bill?</td><td class="r t">06:49</td></tr><tr><td class="m">You</td><td class="you">9.2 07700 900231</td><td class="r t">06:50</td></tr><tr><td class="m">Moorhand</td><td class="">£132 bill texted to her skipper.</td><td class="r t">06:51</td></tr></tbody></table>
+</div>
+<p class="gauge"><b>Row D: 18 of 24 taken</b>One mark for each mooring. Hollow means free. For harbours with 20 to 300 moorings.</p>
+<ul class="stripe" role="img" aria-label="Row D: 18 of 24 moorings taken"><li></li><li></li><li class="free"></li><li></li><li></li><li></li><li class="free"></li><li></li><li></li><li></li><li></li><li class="free"></li><li class="free"></li><li></li><li></li><li></li><li></li><li></li><li class="free"></li><li></li><li></li><li class="free"></li><li></li><li></li></ul>
+</main>
+</body>
+</html>

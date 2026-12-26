@@ -1,0 +1,111 @@
+{
+  "obvious_answer": {
+    "description": "A sea chart: pale blue water, sand-coloured land, a red buoy, a mooring plan as the hero. Good, and exactly what an unassisted run produced for this brief.",
+    "evidence": "Baseline run on 2026-12-26 with the same product description and no skill",
+    "tags": {
+      "concept": "sea chart",
+      "type": "heavy grotesque + neutral sans",
+      "colour": "pale water blue",
+      "imagery": "map diagram",
+      "voice": "calm deputy"
+    }
+  },
+  "recommended": "working-hull",
+  "chosen": "working-hull",
+  "territories": [
+    {
+      "id": "working-hull",
+      "name": "Working hull",
+      "idea": "The brand is painted, not designed. Green topsides, a counted yellow stripe, red oxide below, and the whiteboard's own shorthand as the headline.",
+      "tags": {
+        "concept": "hull paint",
+        "type": "painted slab",
+        "colour": "enamel green, yellow, oxide",
+        "imagery": "flat paint and equipment",
+        "voice": "blunt and dry"
+      },
+      "type_direction": "Bitter 800 with Source Sans 3",
+      "colour_direction": "Three flat paints on fog",
+      "imagery_direction": "Close, side-on photographs of hulls, cleats and chain in flat weather",
+      "references": [
+        {
+          "source": "love.1",
+          "take": "Three colours, each with a job"
+        },
+        {
+          "source": "BP&O",
+          "take": "Look for identities built from one flat-colour structure"
+        },
+        {
+          "source": "Fonts In Use",
+          "take": "Look for slab serifs used in signage and transport"
+        }
+      ],
+      "voice_sample": "Kittiwake D2 6n. On the quay, Moorhand is just a phone number.",
+      "trade_off": "Strong at size, heavy in small spaces. The app must use the paint sparingly or tables will drown."
+    },
+    {
+      "id": "duty-log",
+      "name": "Duty log",
+      "idea": "The harbour office logbook. Everything is a timed entry, set like tide tables.",
+      "tags": {
+        "concept": "logbook",
+        "type": "small text, all one size",
+        "colour": "ink on white, one blue",
+        "imagery": "none, type only",
+        "voice": "timestamped entries"
+      },
+      "type_direction": "Source Sans 3 only, two weights",
+      "colour_direction": "Ink, white and one ballpoint blue",
+      "imagery_direction": "No pictures. Rules, columns and times",
+      "references": [
+        {
+          "source": "love.2",
+          "take": "Alignment instead of boxes"
+        },
+        {
+          "source": "Siteinspire",
+          "take": "Look for type-only sites with dense tables"
+        },
+        {
+          "source": "Refero",
+          "take": "Look for log and timeline views"
+        }
+      ],
+      "voice_sample": "06:42. Kittiwake in. Mooring D2. Two nights.",
+      "trade_off": "The best app, the weakest poster. Nobody stops scrolling for a table."
+    },
+    {
+      "id": "slip-crew",
+      "name": "Slip crew",
+      "idea": "The people who run small harbours, named and photographed at work.",
+      "tags": {
+        "concept": "portraits of staff",
+        "type": "handwritten labels + plain sans",
+        "colour": "oilskin orange on grey",
+        "imagery": "documentary portraits",
+        "voice": "first-person stories"
+      },
+      "type_direction": "Marker-pen labels over a plain sans",
+      "colour_direction": "Oilskin orange against wet concrete",
+      "imagery_direction": "Real staff, real weather, no posing",
+      "references": [
+        {
+          "source": "Brand New",
+          "take": "Look for co-operative and union identities led by people"
+        },
+        {
+          "source": "Savee",
+          "take": "Collect documentary workwear photography"
+        },
+        {
+          "source": "Recent",
+          "take": "Look for hand-lettered labels used with restraint"
+        }
+      ],
+      "voice_sample": "I've got 140 moorings and one Saturday lad.",
+      "trade_off": "Needs real people and a photographer. With no customers yet, faking it would be a lie."
+    }
+  ],
+  "reasoning": "love.1 is the strongest reference and the only one with a structure to borrow. The bold slider is 4, which rules out Duty log as the lead. The profile records no customer proof, which rules out Slip crew for now. Borrow Duty log's ruled tables inside the app, because love.2 asks for them."
+}

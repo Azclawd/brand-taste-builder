@@ -1,0 +1,45 @@
+{
+  "applications": {
+    "landing": {
+      "strap": "Harbour software",
+      "headline": "Kittiwake D2 6n",
+      "lead": "On the quay, Moorhand is just a phone number.",
+      "body": "Text it boat, mooring, nights. It books Kittiwake in, marks D2 as taken and sends the £132 bill. New boat? It texts back once to ask her length and who to bill.",
+      "primary_action": "Text a boat to 07700 900118",
+      "secondary_action": "Learn moorhand",
+      "slip": [
+        "You, 06:49: Kittiwake D2 6n",
+        "Moorhand, 06:49: Booked to Sunday noon. New to us. Length, and a number for the bill?",
+        "You, 06:50: 9.2 07700 900231",
+        "Moorhand, 06:51: £132 bill texted to her skipper."
+      ],
+      "gauge": "Row D: 18 of 24 taken. For harbours with 20 to 300 moorings."
+    },
+    "app_header": {
+      "title": "Tuesday, high water 14:20",
+      "entry_label": "Texted from the quay, 07:12",
+      "entry": "Puffin D3 2n",
+      "entry_reads_as": "Booked: Puffin, 6.5 m, on D3 for two nights at £16. £32 bill sent.",
+      "action": "Undo",
+      "alert": "Mary Ann left on Monday owing £66.",
+      "alert_action": "Text her skipper",
+      "status": "Row D: 19 of 24 taken"
+    },
+    "social": {
+      "headline": "Kittiwake D2 6n",
+      "body": "That’s moorhand: shorthand for harbours. Text it from the quay and the £132 bill is already on its way."
+    },
+    "og": {
+      "headline": "Kittiwake D2 6n",
+      "lead": "Text that. Kittiwake’s booked in and billed.",
+      "body": "On the quay, Moorhand is just a phone number."
+    },
+    "email": {
+      "subject": "Kittiwake leaves D2 on Sunday",
+      "headline": "D2 is free from noon on Sunday",
+      "body": "Kittiwake has paid the £132. Two 11-metre boats are waiting, and D2 is the only free mooring that takes them.",
+      "action": "Offer D2 to Curlew Too",
+      "reply": "Or text it: Curlew Too D2 2n Sun"
+    }
+  }
+}

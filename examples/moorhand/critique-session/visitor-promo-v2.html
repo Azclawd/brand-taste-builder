@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visitor season promo, version 2 (fictional, corrected)</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:var(--background);color:var(--foreground);font:400 var(--size-body)/1.5 var(--font-body)}
+.hull{position:relative;overflow:hidden;background:var(--topside);color:var(--topside-foreground);--under:22%;--line:26px}
+.hull::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--under);background:var(--underside)}
+.stripe{position:absolute!important;left:0;right:0;bottom:var(--under);height:var(--line);display:flex;gap:6px;padding:0 0 6px;box-sizing:content-box;list-style:none}
+.stripe li{flex:1;border:3px solid var(--signal);background:var(--signal);transition:background-color var(--duration-settle) var(--ease-settle)}
+.stripe li.free{background:transparent}
+.stripe.fold{flex-wrap:wrap;height:calc(var(--line)*2 + 5px);gap:5px}.stripe.fold li{flex:1 0 calc(100%/12 - 5px);height:var(--line)}
+.hull>*{position:relative;z-index:1}
+.hull>.stripe{z-index:0}
+.word{font:800 30px/1 var(--font-display);letter-spacing:-.02em}
+.short{font:800 72px/.98 var(--font-display);letter-spacing:-.02em}
+table{border-collapse:collapse;width:100%;background:var(--card);color:var(--card-foreground);font:400 20px/1.3 var(--font-body)}
+th{font-weight:600;text-align:left;color:var(--muted-foreground);font-size:17px}
+th,td{padding:0 20px;height:56px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{height:46px}
+tr:last-child td{border-bottom:0}
+.r{text-align:right}.m{font-weight:600}
+.free td{background:var(--muted);color:var(--foreground)}
+.k{color:var(--muted-foreground);margin-left:8px;font-size:17px}.k.v{color:var(--info);font-weight:600}
+.s{vertical-align:middle;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.p{width:1600px;height:900px;padding:44px 72px}
+h1{font:800 124px/.96 var(--font-display);letter-spacing:-.022em;margin:44px 0 26px}
+.lead{font-size:28px;line-height:1.4;max-width:34ch}
+.t{position:absolute!important;right:72px;top:128px;width:620px;font-size:25px}.t td{height:70px}
+.b{position:absolute!important;left:72px;bottom:50px;font-size:25px;line-height:1.35}.b b{display:block;font-weight:600}
+</style>
+</head>
+<body><main class="hull p"><span class="word">Moorhand</span>
+<h1>Four boats.<br>Four texts.</h1>
+<p class="lead">Text each one as it ties up: boat, mooring, nights. The £136 goes out before you’re off the quay.</p>
+<table class="t"><thead><tr><th>Texted on Saturday</th><th class="r">Bill sent</th></tr></thead><tbody><tr><td class="m">Puffin D3 2n</td><td class="r m">£32</td></tr><tr><td class="m">Sandpiper D7 1n</td><td class="r m">£16</td></tr><tr><td class="m">Merganser D12 3n</td><td class="r m">£66</td></tr><tr><td class="m">Guillemot D13 1n</td><td class="r m">£22</td></tr></tbody></table>
+<p class="b"><b>Row D: 22 of 24 taken</b>Example harbour. Figures are made up.</p><ul class="stripe" role="img" aria-label="Row D: 22 of 24 moorings taken"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li class="free"></li><li></li><li></li><li class="free"></li><li></li><li></li></ul></main></body>
+</html>

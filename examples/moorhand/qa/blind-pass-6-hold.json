@@ -1,0 +1,121 @@
+{
+  "evaluator": "A fresh Claude subagent. It read only the packet (and renders from round 3 on) and no strategy. Not perfectly blind: its session background could include the project's name or folder path.",
+  "independent": true,
+  "guess_product": "Berth/mooring management software for small harbours: staff text a terse line (boat, mooring, nights) and it makes the booking, updates the mooring plan and sends the bill.",
+  "guess_audience": "Harbour masters and quay staff at small UK harbours with 20 to 300 moorings, currently working from a whiteboard.",
+  "swap_test": [
+    {
+      "company": "Marina and berth management suite (close neighbour)",
+      "could_use_it": true,
+      "why": "If it had text entry, every line and the counted stripe would transfer untouched. The protection is the input method, not the message."
+    },
+    {
+      "company": "Harbour dues and visitor payment tool sold to harbour offices (close neighbour)",
+      "could_use_it": true,
+      "why": "Boat, mooring, nights, bill is its whole job too. Only the texting claim would need to be true."
+    },
+    {
+      "company": "Mooring association or yacht club admin software (close neighbour)",
+      "could_use_it": true,
+      "why": "Same rows, boats, visitors, residents and unpaid nights; the copy and stripe fit with the name changed."
+    },
+    {
+      "company": "Boatyard and winter storage software (close neighbour)",
+      "could_use_it": false,
+      "why": "Hull colours fit perfectly, but nights, high water and visiting boats do not describe a yard."
+    },
+    {
+      "company": "Consumer app for skippers finding a visitor mooring (close neighbour)",
+      "could_use_it": false,
+      "why": "Same vocabulary, wrong side of the counter: the copy speaks to staff who bill skippers."
+    },
+    {
+      "company": "Campsite and caravan park booking software",
+      "could_use_it": false,
+      "why": "The structure is identical (name, pitch, nights, occupied/free strip), but boats, quay and tide would have to be rewritten."
+    },
+    {
+      "company": "Hotel or B&B property management system",
+      "could_use_it": false,
+      "why": "A room grid with nights and bills is the same mechanism, but none of the wording survives."
+    },
+    {
+      "company": "Car park operator",
+      "could_use_it": false,
+      "why": "The segmented occupancy bar would work as a bay counter; the copy and hull colours would not."
+    },
+    {
+      "company": "Self-storage chain",
+      "could_use_it": false,
+      "why": "Could take the filled/hollow unit strip; nothing else."
+    },
+    {
+      "company": "Heritage paint or outdoor clothing brand",
+      "could_use_it": false,
+      "why": "Dark green, oxide red, cream and a chunky slab serif suit it well, but the shorthand and stripe mean nothing there."
+    },
+    {
+      "company": "Craft brewery or seafood restaurant",
+      "could_use_it": false,
+      "why": "Would happily wear the palette and Bitter headline; the copy is about bills and moorings."
+    },
+    {
+      "company": "SMS invoicing tool for tradespeople",
+      "could_use_it": false,
+      "why": "Text-a-line-get-a-bill is the same promise, but the example, stripe and vocabulary are all harbour."
+    },
+    {
+      "company": "Private-practice or salon scheduling SaaS",
+      "could_use_it": false,
+      "why": "The app's sidebar, alert box and table could be reskinned for it in minutes, but the copy could not."
+    }
+  ],
+  "generic_lines": [
+    {
+      "line": "Harbour software you text",
+      "why": "A category label; any harbour rival with an SMS feature can print it."
+    },
+    {
+      "line": "Text it from the quay.",
+      "why": "The main instruction, and free to any marina tool with a phone number."
+    },
+    {
+      "line": "One bar of signal is enough.",
+      "why": "Stock low-connectivity reassurance for any field-service or SMS product."
+    },
+    {
+      "line": "For harbours with 20 to 300 moorings.",
+      "why": "Standard sizing line; any marina software site could carry it."
+    },
+    {
+      "line": "Row D: 18 of 24 taken",
+      "why": "A plain occupancy readout from any berth, parking or campsite system."
+    },
+    {
+      "line": "Plan: D2 taken until Sunday noon",
+      "why": "Any booking system's status line."
+    },
+    {
+      "line": "Harbour software that reads what you’d write on the whiteboard.",
+      "why": "The replace-your-whiteboard pitch is a stock move in small-business software, though the reading twist helps."
+    },
+    {
+      "line": "Mary Ann left on Monday owing £66.",
+      "why": "Good plain writing, but any berth-billing tool could show it."
+    },
+    {
+      "line": "Text her skipper",
+      "why": "Any marina product's arrears action."
+    },
+    {
+      "line": "D2 is free from noon on Sunday",
+      "why": "Any reservation tool's vacancy notice."
+    },
+    {
+      "line": "Your rows / Prices / Visitors / Bills",
+      "why": "Interchangeable navigation labels."
+    }
+  ],
+  "strongest_attack": "The headline is a riddle: a stranger sees 'Kittiwake D2 6n' in enormous type before learning that it is a text message, and the only line naming the category is the smallest thing on the page; the social card depends on a coined name to explain a code. The proof then undercuts the promise: the landing page says the text books the boat in and sends the bill, yet the app shows Puffin, texted at 06:49, still waiting for someone to press 'Add Puffin' with D3 marked free, and nothing explains how three words gave the system a visiting boat's length, rate or contact details. Strip out the headline and stripe and what remains is a heritage-green, slab-serif site on a stock admin table, with a stripe that reads as a progress bar or hazard tape until a caption decodes it.",
+  "score_distinct_1_to_10": 7
+}
