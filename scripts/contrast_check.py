@@ -87,10 +87,11 @@ def main():
         return 0
     if not a.tokens:
         ap.error("give a tokens.json or --pair")
-    n, fails = check(json.loads(Path(a.tokens).read_text()))
+    n, fails = check(json.loads(Path(a.tokens).read_text(encoding="utf-8-sig")))
     print("\n".join(f"FAIL {f}" for f in fails) or f"PASS {n} contrast and colour-vision checks")
     return bool(fails)
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

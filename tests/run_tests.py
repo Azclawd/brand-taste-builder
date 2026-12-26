@@ -7,7 +7,9 @@ The prompts and graders in each case folder are for model runs (claude plugin ev
 import contextlib
 import io
 import json
+import os
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -26,7 +28,7 @@ import qa_gate as Q  # noqa: E402
 import validate_tokens as V  # noqa: E402
 
 EX, CASES = ROOT / "examples" / "moorhand", ROOT / "tests" / "cases"
-read = lambda p: json.loads(Path(p).read_text())
+read = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
 
 
 class Base(unittest.TestCase):
@@ -72,6 +74,27 @@ class Scenarios(Base):
         run("template")
         self.assertEqual(read(Path(d) / "profile.json"), p, "template must never overwrite")
 
+    def test_example_words_do_not_leak_into_other_brands(self):
+        p = read(EX / "profile.json")
+        for s in ("product", "positioning", "constraints", "culture"):
+            p[s] = {k: ([] if isinstance(v, list) else "x") for k, v in p[s].items()}
+        p.update(competitors=[], surfaces=["web"], assumptions=[], unknowns=[], taste={"loves": [], "hates": [], "rules": []})
+        p["assets"]["notes"] = ""
+        self.assertNotRegex(P.render(p).lower(), r"harbour|moor|boat")
+
+    def test_scripts_run_where_utf8_is_not_the_default(self):
+        env = {**os.environ, "PYTHONUTF8": "0", "PYTHONCOERCECLOCALE": "0", "LC_ALL": "C"}
+        for c in (["build_system.py", str(self.b / "brand.json")], ["qa_gate.py", "packet", str(self.b)], ["qa_gate.py", "run", str(self.b)], ["genericness.py", str(self.b)]):
+            r = subprocess.run([sys.executable, str(ROOT / "scripts" / c[0])] + c[1:], capture_output=True, env=env)
+            self.assertNotIn(b"Traceback", r.stderr, c)
+
+    def test_first_critique_creates_its_folder(self):
+        a = self.tmp / "ad.txt"
+        a.write_text("Unlock seamless harbour bookings!")
+        out = self.tmp / "new" / "critiques" / "ad.json"
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "critique_asset.py"), "scan", str(a), "--brand", str(EX), "--out", str(out)], capture_output=True, text=True)
+        self.assertEqual((r.returncode, out.exists()), (0, True), r.stderr)
+
     def test_2_existing_brand_evolution_keeps_the_green(self):
         p = read(CASES / "existing-brand-evolution/files/brand/profile.json")
         self.assertEqual(P.problems(p), [])
@@ -84,7 +107,7 @@ class Scenarios(Base):
     def test_3_no_logo_yet_still_needs_a_full_brief(self):
         p = read(CASES / "no-logo-yet/files/brand/profile.json")
         self.assertEqual(P.problems(p), [])
-        book = (self.b / "brand-book.md").read_text()
+        book = (self.b / "brand-book.md").read_text(encoding="utf-8")
         for part in ("Construction", "Clearspace", "Minimum sizes", "Variants", "Misuse", "not a finished logo"):
             self.assertIn(part, book)
         (self.b / "brand-book.md").write_text(book.replace("## Logo", "## Mark"))
@@ -167,7 +190,7 @@ class GateCannotBeFooled(Base):
 
     def test_hand_edited_css_is_caught(self):
         p = self.b / "tokens.css"
-        p.write_text(p.read_text().replace("--primary: var(--brand-enamel)", "--primary: teal"))
+        p.write_text(p.read_text(encoding="utf-8").replace("--primary: var(--brand-enamel)", "--primary: teal"))
         self.assertIn("tokens.css has drifted", Q.run(self.b)[1])
 
     def test_red_green_status_clash_is_caught(self):

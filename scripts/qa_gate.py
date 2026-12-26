@@ -25,7 +25,7 @@ HOLE = re.compile(r"\b(TODO|TBD|FIXME|lorem ipsum|placeholder text|insert \w+ he
 
 
 def packet(f):
-    b, copy = (json.loads((f / n).read_text()) for n in ("brand.json", "copy.json"))
+    b, copy = (json.loads((f / n).read_text(encoding="utf-8-sig")) for n in ("brand.json", "copy.json"))
     hide = lambda s: re.sub(re.escape(b["name"]), "[NAME]", s, flags=re.I)
     L = ["# Blind packet", "", "You have not seen this brand's strategy. Judge only what is here, plus any nameless renders supplied with it.", "", "## Copy", ""]
     for app, c in copy["applications"].items():
@@ -42,7 +42,7 @@ def packet(f):
         "", "List at least eight kinds of company in swap_test, across different industries, close neighbours included.", ""]
     text = "\n".join(L)
     (f / "qa").mkdir(exist_ok=True)
-    (f / "qa" / "blind-packet.md").write_text(text)
+    (f / "qa" / "blind-packet.md").write_text(text, encoding="utf-8")
     return text
 
 
@@ -54,7 +54,7 @@ def blind(f):
     p = f / "qa" / "blind-pass.json"
     if not p.exists():
         return ["no blind pass yet: run 'packet', give it to a judge with no context, save the answer as qa/blind-pass.json"]
-    j, out = json.loads(p.read_text()), []
+    j, out = json.loads(p.read_text(encoding="utf-8-sig")), []
     if j.get("packet_of") != sha(f):
         out.append(f"blind pass is stale: brand.json or copy.json changed since (set packet_of to {sha(f)} only after re-judging)")
     if j.get("independent") is not True:
@@ -82,13 +82,13 @@ def docs(f):
         if not p.exists():
             out.append(f"{name} missing")
             continue
-        t = p.read_text()
+        t = p.read_text(encoding="utf-8-sig")
         hs = " ".join(re.findall(r"^#+ (.+)$", t, re.M)).lower()
         out += [f"{name}: no '{h}' section" for h in heads if h.lower() not in hs]
         m = HOLE.search(t)
         if m:
             out.append(f"{name}: unfinished text '{m.group()}'")
-    b = json.loads((f / "brand.json").read_text())
+    b = json.loads((f / "brand.json").read_text(encoding="utf-8-sig"))
     for k, x in b["type"]["families"].items():
         if not x.get("licence") or not x.get("licence_evidence"):
             out.append(f"type.{k}: licence or its evidence is not recorded")
@@ -100,12 +100,12 @@ def run(f):
     drift = []
     try:
         b = build_system.load(f / "brand.json")
-        drift = [f"{n} has drifted from brand.json" for n, t in build_system.outputs(b).items() if not (f / n).exists() or (f / n).read_text() != t]
+        drift = [f"{n} has drifted from brand.json" for n, t in build_system.outputs(b).items() if not (f / n).exists() or (f / n).read_text(encoding="utf-8-sig") != t]
     except SystemExit as e:
         drift = [str(e)]
     gen, warn = genericness.check(f)
     try:
-        con = contrast_check.check(json.loads((f / "tokens.json").read_text()))
+        con = contrast_check.check(json.loads((f / "tokens.json").read_text(encoding="utf-8-sig")))
     except (OSError, ValueError, KeyError) as e:
         con = (0, [f"tokens.json: {e}"])
     checks = [("Profile complete", [f"{a}: {q}" for a, q in profile_tool.problems(prof)] if prof else ["no profile.json"]),
@@ -124,7 +124,7 @@ def run(f):
         L += ["", "## Defended choices", ""] + [f"- {w}" for w in warn]
     bp = f / "qa" / "blind-pass.json"
     if bp.exists():
-        j = json.loads(bp.read_text())
+        j = json.loads(bp.read_text(encoding="utf-8-sig"))
         near = [x["company"] for x in j.get("swap_test", []) if x.get("could_use_it")]
         L += ["", "## Blind judgement", "", f"- Held {len(list((f / 'qa').glob('blind-pass-*-hold.json')))} time(s) before this one. Distinctiveness now {j.get('score_distinct_1_to_10')}/10.",
               f"- Companies the judge said could reuse it: {', '.join(near) or 'none'}.",
@@ -133,7 +133,7 @@ def run(f):
     L += ["", "## Still unknown", "", "SHIP means the system is sound. It does not settle these:", ""] + ([f"- {u}" for u in unk] or ["- Nothing recorded."])
     text = "\n".join(L) + "\n"
     (f / "qa").mkdir(exist_ok=True)
-    (f / "qa" / "qa-report.md").write_text(text)
+    (f / "qa" / "qa-report.md").write_text(text, encoding="utf-8")
     return ship, text
 
 
@@ -153,4 +153,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

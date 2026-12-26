@@ -64,7 +64,7 @@ def words(x):
 def check(folder):
     f, fails, warns = Path(folder), [], []
     try:
-        b, copy, terr = (json.loads((f / n).read_text()) for n in ("brand.json", "copy.json", "territories.json"))
+        b, copy, terr = (json.loads((f / n).read_text(encoding="utf-8-sig")) for n in ("brand.json", "copy.json", "territories.json"))
     except (OSError, json.JSONDecodeError) as e:
         return [f"cannot read: {e}"], []
     defended = b.get("defended", {})
@@ -128,4 +128,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

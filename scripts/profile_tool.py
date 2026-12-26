@@ -89,13 +89,13 @@ def problems(p):
 
 def load(d):
     f = Path(d) / "profile.json"
-    return json.loads(f.read_text()) if f.exists() else None
+    return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else None
 
 
 def render(p):
     L = [f"# Brand profile: {get(p, 'product.name')}", ""]
     if p.get("fictional"):
-        L += ["> Fictional brand. Every name, person, harbour, price and figure is invented.", ""]
+        L += ["> Fictional brand. Every name, person, place, price and figure is invented.", ""]
     L += [f"- **What it is:** {get(p, 'product.what')}", f"- **Who it is for:** {get(p, 'product.audience')}",
           f"- **Instead of:** {get(p, 'positioning.alternative')}", f"- **Because:** {get(p, 'positioning.reason')}",
           f"- **Surfaces:** {', '.join(p['surfaces'])}", "", "## Personality", ""]
@@ -137,7 +137,7 @@ def main():
             print("profile.json already exists; left untouched")
             return 0
         d.mkdir(parents=True, exist_ok=True)
-        (d / "profile.json").write_text(json.dumps(EMPTY, indent=2) + "\n")
+        (d / "profile.json").write_text(json.dumps(EMPTY, indent=2) + "\n", encoding="utf-8")
         print(f"wrote {d}/profile.json")
         return 0
     if p is None:
@@ -161,7 +161,7 @@ def main():
             print(f"FAIL {path}: {q}")
         return 1
     if a.cmd == "render":
-        (d / "profile.md").write_text(render(p))
+        (d / "profile.md").write_text(render(p), encoding="utf-8")
         print(f"wrote {d}/profile.md")
     else:
         print("PASS profile complete")
@@ -169,4 +169,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

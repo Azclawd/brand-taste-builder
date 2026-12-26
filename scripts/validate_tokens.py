@@ -112,7 +112,7 @@ def check(folder):
     f, count = Path(folder), [0]
     fails = []
     try:
-        doc = json.loads((f / "tokens.json").read_text())
+        doc = json.loads((f / "tokens.json").read_text(encoding="utf-8-sig"))
     except (OSError, json.JSONDecodeError) as e:
         return 0, [f"tokens.json: {e}"]
     walk(doc, doc, "", None, fails, count)
@@ -127,8 +127,8 @@ def check(folder):
         if miss:
             fails.append(f"color.{m}: missing shadcn roles {', '.join(miss)}")
     cssf, twf = f / "tokens.css", f / "tailwind-theme.css"
-    css = cssf.read_text() if cssf.exists() else ""
-    tw = twf.read_text() if twf.exists() else ""
+    css = cssf.read_text(encoding="utf-8-sig") if cssf.exists() else ""
+    tw = twf.read_text(encoding="utf-8-sig") if twf.exists() else ""
     if not css:
         fails.append("tokens.css missing")
     else:
@@ -158,4 +158,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

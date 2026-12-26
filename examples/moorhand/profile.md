@@ -1,6 +1,6 @@
 # Brand profile: Moorhand
 
-> Fictional brand. Every name, person, harbour, price and figure is invented.
+> Fictional brand. Every name, person, place, price and figure is invented.
 
 - **What it is:** Software for small harbours. Staff text a visiting boat from the quay, the way they already write it on the whiteboard, and Moorhand makes the booking, the mooring plan and the bill.
 - **Who it is for:** Harbour masters and seasonal staff at harbours with 20 to 300 moorings, often standing on a quay with wet hands and one bar of signal.

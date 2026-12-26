@@ -18,13 +18,16 @@ Claude can already make you one good-looking page. What it won't do unasked is f
 
 ## Install
 
-It takes under a minute. You need nothing else in the Claude app. In Claude Code you need Python 3.9 or later, which macOS and most Linux systems have. There are no packages to install.
+It takes under a minute. In the Claude app, code execution must be on (step 1). In Claude Code you need Python 3.9 or later, which macOS and most Linux systems have. There are no packages to install.
 
 ### Claude app (web, desktop or mobile)
 
-1. Open [`dist/brand-taste-builder.skill`](dist/brand-taste-builder.skill) and press the download button.
-2. In Claude, open **Settings → Capabilities → Skills** and add the file. Menu names can differ by plan and app version, and some organisations restrict this.
-3. Start a new chat and say: `Build me a brand for …`
+1. In **Settings → Capabilities**, check that **Create and edit files** is on. Some accounts call it **Code execution and file creation**.
+2. Open [`dist/brand-taste-builder.zip`](dist/brand-taste-builder.zip) and press the download button. Don't unzip it. If your browser unzips it for you, zip the `brand-taste-builder` folder again.
+3. Go to [claude.ai/plugins](https://claude.ai/plugins), or **Plugins** in the sidebar. Press **Add**, then **Upload plugin**, and choose the zip. It takes skills too.
+4. Start a new chat and say: `Build me a brand for …`
+
+If your sidebar says **Customize** instead, go to **Customize → Skills → + → Create skill → Upload a skill**. On Team and Enterprise plans, an owner may need to allow uploads. Upload from a computer if you can; Claude's help pages don't cover phones. Steps checked on 26 December 2026 against [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Claude Code
 
@@ -183,7 +186,7 @@ Seven judges looked at it over six rounds of changes. The brand got much better:
 | `palette.x is outside sRGB` | Use the lower chroma value the message suggests |
 | `tokens.css has drifted` | Someone edited a generated file. Change `brand.json` and rebuild |
 | `blind pass is stale` | The brand changed after it was judged. Judge it again |
-| `python3: command not found` | Install Python from python.org. Without it, the skill still works but marks measured checks "not run" and won't say SHIP |
+| `python3: command not found` | Install Python from python.org. On Windows, use `python` or `py` instead of `python3`. Without it, the skill still works but marks measured checks "not run" and won't say SHIP |
 
 ## Limits
 

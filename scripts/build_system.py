@@ -43,7 +43,7 @@ def fail(msg):
 
 
 def load(path):
-    b = json.loads(Path(path).read_text())
+    b = json.loads(Path(path).read_text(encoding="utf-8-sig"))
     for k in ("name", "palette", "roles", "type", "space", "radius", "motion"):
         if k not in b:
             fail(f"missing '{k}'")
@@ -62,7 +62,7 @@ def load(path):
             if v not in b["palette"]:
                 fail(f"roles.{m}.{k} points at unknown colour '{v}'")
     rules = Path(path).parent / "rules.json"
-    b["_rules"] = json.loads(rules.read_text())["rules"] if rules.exists() else []
+    b["_rules"] = json.loads(rules.read_text(encoding="utf-8-sig"))["rules"] if rules.exists() else []
     return b
 
 
@@ -290,11 +290,11 @@ def main():
     for f, text in outputs(b).items():
         p = out / f
         if a.check:
-            if not p.exists() or p.read_text() != text:
+            if not p.exists() or p.read_text(encoding="utf-8-sig") != text:
                 drift.append(f)
         else:
             out.mkdir(parents=True, exist_ok=True)
-            p.write_text(text)
+            p.write_text(text, encoding="utf-8")
     if a.check:
         print(f"FAIL drifted from brand.json: {', '.join(drift)}" if drift else "PASS token files match brand.json")
         return bool(drift)
@@ -309,4 +309,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

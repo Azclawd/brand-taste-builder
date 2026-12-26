@@ -166,9 +166,9 @@ def gather(path, brand_dir):
                 if q.name in ("tokens.css", "components.css"):
                     ev["linked_tokens"] = True
                 else:
-                    ev["css"] += q.read_text()
+                    ev["css"] += q.read_text(encoding="utf-8-sig")
     tok = brand_dir / "tokens.css"
-    base = css_vars(tok.read_text().split(".dark {")[0], {}) if tok.exists() else {}
+    base = css_vars(tok.read_text(encoding="utf-8-sig").split(".dark {")[0], {}) if tok.exists() else {}
     ev["vars"] = css_vars(ev["css"], base)
     return ev
 
@@ -180,8 +180,8 @@ def rules_of(css):
 
 
 def scan(path, brand_dir):
-    brand = json.loads((brand_dir / "brand.json").read_text())
-    rules = json.loads((brand_dir / "rules.json").read_text())["rules"]
+    brand = json.loads((brand_dir / "brand.json").read_text(encoding="utf-8-sig"))
+    rules = json.loads((brand_dir / "rules.json").read_text(encoding="utf-8-sig"))["rules"]
     ev = gather(path, brand_dir)
     v, css = ev["vars"], ev["css"]
     pal = {n: C.oklch_to_rgb8(c["oklch"]) for n, c in brand["palette"].items()}
@@ -276,7 +276,7 @@ def scan(path, brand_dir):
 
 
 def score(j, brand_dir):
-    rules = {r["id"]: r for r in json.loads((brand_dir / "rules.json").read_text())["rules"]}
+    rules = {r["id"]: r for r in json.loads((brand_dir / "rules.json").read_text(encoding="utf-8-sig"))["rules"]}
     meas = {}
     for m in j.get("measured", []):
         old = meas.get(m["id"])
@@ -361,11 +361,12 @@ def main():
         text = json.dumps(merged, indent=2, ensure_ascii=False) + "\n"
         code = 0
     else:
-        s = score(json.loads(Path(a.files[0]).read_text()), bd)
+        s = score(json.loads(Path(a.files[0]).read_text(encoding="utf-8-sig")), bd)
         text, code = markdown(s), 0 if s["verdict"] == "ON BRAND" else 1
         print(f"{s['verdict']} {s['score']}/100")
     if a.out:
-        Path(a.out).write_text(text)
+        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.out).write_text(text, encoding="utf-8")
         print(f"wrote {a.out}")
     else:
         print(text)
@@ -373,4 +374,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

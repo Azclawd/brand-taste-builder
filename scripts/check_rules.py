@@ -26,7 +26,7 @@ def trace_ids(p):
 def check(folder):
     f, fails = Path(folder), []
     try:
-        rules, prof = (json.loads((f / n).read_text()) for n in ("rules.json", "profile.json"))
+        rules, prof = (json.loads((f / n).read_text(encoding="utf-8-sig")) for n in ("rules.json", "profile.json"))
     except (OSError, json.JSONDecodeError) as e:
         return 0, [f"cannot read rules or profile: {e}"]
     rules, ok, seen = rules["rules"], trace_ids(prof), set()
@@ -78,4 +78,5 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     sys.exit(main())

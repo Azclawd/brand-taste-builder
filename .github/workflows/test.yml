@@ -1,15 +1,24 @@
 name: tests
 on: [push, pull_request]
-permissions:
-  contents: read
 jobs:
-  test:
+  linux:
     runs-on: ubuntu-latest
-    container: python:${{ matrix.python }}-slim
     strategy:
-      fail-fast: false
       matrix:
         python: ["3.9", "3.13"]
+    container: python:${{ matrix.python }}-slim
     steps:
       - uses: actions/checkout@v5
       - run: python3 tests/run_tests.py
+  desktop:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v5
+      - run: python tests/run_tests.py
+        if: runner.os == 'Windows'
+      - run: python3 tests/run_tests.py
+        if: runner.os == 'macOS'
