@@ -88,6 +88,13 @@ class Scenarios(Base):
             r = subprocess.run([sys.executable, str(ROOT / "scripts" / c[0])] + c[1:], capture_output=True, env=env)
             self.assertNotIn(b"Traceback", r.stderr, c)
 
+    def test_windows_line_endings_do_not_make_a_judgement_stale(self):
+        before = Q.sha(self.b)
+        for n in ("brand.json", "copy.json"):
+            raw = (self.b / n).read_bytes().replace(b"\r\n", b"\n")
+            (self.b / n).write_bytes(raw.replace(b"\n", b"\r\n"))
+        self.assertEqual(Q.sha(self.b), before)
+
     def test_first_critique_creates_its_folder(self):
         a = self.tmp / "ad.txt"
         a.write_text("Unlock seamless harbour bookings!")

@@ -47,7 +47,8 @@ def packet(f):
 
 
 def sha(f):
-    return hashlib.sha256((f / "copy.json").read_bytes() + (f / "brand.json").read_bytes()).hexdigest()[:12]
+    raw = (f / "copy.json").read_bytes() + (f / "brand.json").read_bytes()
+    return hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()[:12]  # Windows line endings are not a change
 
 
 def blind(f):
